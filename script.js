@@ -95,18 +95,18 @@
       S5 — another NEW algorithm set
         --------------------------------------------------------- */
     const algsS5 = {
-      "solveStep1": "D' R2 D' B' D' B D' L' D2 L D L' D' L",
-      "solveStep2": "z2 R U' L' U R' U' L F' U B U' F U B' R' U2 R U R' U2 L U' R U L'",
-      "solveStep3": "B E' B' L E2 L' B' E' B E F' E2 F E2 R E2 R' B' E2 B R' E R E R' E' R E' R' E2 R ",
-      "solveStep4": "R E' R E R2 E R' E' R E2 R2 E2 R2",
-      "solveStep5": "S E' S' E",
-      "resetStep1": "L' D L D' L' D2 L D B' D B D R2 D",
-      "resetStep2": "L U' R' U L' U2 R U' R' U2 R B U' F' U B' U' F L' U R U' L U R' z2",
-      "resetStep3": "R' E2 R E R' E R E' R' E' R B' E2 B R E2 R' E2 F' E2 F E' B' E B L E2 L' B E B'",
-      "resetStep4": "R2 E2 R2 E2 R' E R E' R2 E' R' E R'",
-      "resetStep5": "E' S E S'",
-      "FullSolve":  "D' R2 D' B' D' B D' L' D2 L D L' D' L z2 R U' L' U R' U' L F' U B U' F U B' R' U2 R U R' U2 L U' R U L' B E' B' L E2 L' B' E' B E F' E2 F E2 R E2 R' B' E2 B R' E R E R' E' R E' R' E2 R R E' R E R2 E R' E' R E2 R2 E2 R2 S E' S' E",
-      "Scramble":  "U R2 U' R2 L2 U' L B' L2 U2 R D2 R B2 L' F2 U2 L' B2 U2 S E S' E'",
+      "solveStep1": "D F' D' F' D' F D  R D B' D' B",
+      "solveStep2": "z2 R U' L' U R' U' L F' U B U' F U B' U2",
+      "solveStep3": "E R' E2 R E2 B E2 B' E F E' F' E' R E R' E R' E2 R L E  L2 E L E L' E2 L",
+      "solveStep4": "F E' F E F2 E F' E' F R2 E R2",
+      "solveStep5": "E2 M E2 M'",
+      "resetStep1": "B' D B D' R' D' F' D F D F D'",
+      "resetStep2": "U2 B U' F' U B' U' F L' U R U' L U R' z2",
+      "resetStep3": "L' E2 L E' L' E' L2 E' L' R' E2 R E' R E' R' E F E F' E' B E2 B' E2 R' E2 R E'",
+      "resetStep4": "R2 E' R2 F' E F E' F2 E' F' E F'",
+      "resetStep5": "M E2 M' E2",
+      "FullSolve":  "D F' D' F' D' F D  R D B' D' B z2 R U' L' U R' U' L F' U B U' F U B' U2  E R' E2 R E2 B E2 B' E F E' F' E' R E R' E R' E2 R L E  L2 E L E L' E2 L F E' F E F2 E F' E' F R2 E R2 E2 M E2 M'",
+      "Scramble":  "R' B D R2 U' L B L U2 F L2 D2 R2 U2 F U2 L2 B L2",
     };
 
     /* ---------------------------------------------------------
