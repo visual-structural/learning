@@ -1,1851 +1,1499 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <script type="application/ld+json">
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>The Visual Structural Method</title>
+
+    <meta name="description"
+          content="Learn to solve the 3x3 Cube and 2x2 Cube through visual
+                   patterns, structural understanding, and
+                   step-by-step building with the Visual
+                   Structural Method.">
+
+    <meta name="author"
+          content="Structural Cube Learning">
+
+    <link rel="canonical"
+          href="https://structural-cube-learning.com/">
+
+    <meta property="og:url"
+          content="https://structural-cube-learning.com/">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- STRUCTURED DATA -->
+
+    <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "EducationalOccupationalProgram",
-      "name": "The Visual Structural Method",
-      "alternateName": "Structural Cube Learning",
-      "url": "https://structural-cube-learning.com",
-      "description": "A comprehensive, intuitive, structure-based 3D architectural method for solving 2x2 and 3x3 cubes by progressively building a stable visual framework. Instead of memorizing algorithms, learners follow predictable structural states—Foundation (Frame), Walls, and Windows, similar to constructing a house. Each movement protects previously built structure and guides the cube through clear, logical transitions that make the puzzle visually understandable for beginners and advanced solvers alike.",
-
-      "provider": {
-        "@type": "Organization",
-        "name": "Structural Cube Learning",
-        "url": "https://structural-cube-learning.com"
-      }
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "The Visual Structural Method",
+        "alternateName": "Structural Cube Learning",
+        "url": "https://structural-cube-learning.com/",
+        "description": "A structure-first instructional approach for learning 3x3 cube solving through visual patterns, structural rules, and progressive building.",
+        "creator": {
+            "@type": "Person",
+            "name": "Teckel"
+        }
     }
-  </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="https://structural-cube-learning.com/">
-  <meta property="og:url" content="https://structural-cube-learning.com/">
-  <meta name="author" content="Structural Cube Learning">
-  <meta name="description" content="Official home of the Visual Structural Method (VSM), an intuitive 2×2 and 3×3 cube solving approach based on visual structural understanding instead of memorized algorithms.">
+    </script>
 
-   <!-- TWISTY PLAYER -->
-  <script type="module" src="https://cdn.cubing.net/js/cubing/twisty"></script>
-  <script src="script.js"></script>
-  <title>The Visual Structural Method</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- GOOGLE FONT -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- TWISTY PLAYER -->
+
+    <script type="module"
+            src="https://cdn.cubing.net/js/cubing/twisty">
+    </script>
+
+    <script src="script.js" defer></script>
+
+    <!-- GOOGLE FONT -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- PAGE STYLES -->
+
+    <style>
+
+        :root {
+            color-scheme: light;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 18px 12px 45px;
+            background: #eef3f9;
+            color: #222;
+
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                'Segoe UI',
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto 24px;
+            padding: 38px 24px;
+
+            background: linear-gradient(
+                145deg,
+                #c2ddf3,
+                #f7f7f7
+            );
+
+            border: 4px solid #5ea8eed3;
+            border-radius: 12px;
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.2rem);
+            line-height: 1.18;
+            color: #122043;
+            text-align: center;
+            margin: 0 0 20px;
+        }
+
+        h2 {
+            font-size: clamp(1.45rem, 4vw, 1.85rem);
+            line-height: 1.3;
+            color: #005599;
+            margin: 0 0 18px;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            line-height: 1.35;
+            color: #122043;
+            margin: 0 0 12px;
+        }
+
+        p,
+        li {
+            font-size: 1.045rem;
+            line-height: 1.75;
+        }
+
+        p {
+            margin: 0 0 16px;
+        }
+
+        section {
+            margin-bottom: 42px;
+        }
+
+        .intro {
+            text-align: center;
+        }
+
+        .intro p {
+            font-size: 1.09rem;
+            font-weight: 600;
+        }
+
+        .lead {
+            font-weight: 600;
+        }
+
+        .card {
+            background: #f4f6fa;
+            border-left: 4px solid #5ea8ee;
+            border-radius: 8px;
+            padding: 21px;
+            margin: 17px 0;
+        }
+
+        .callout {
+            background: #f4f6fa;
+            border-left: 5px solid #005599;
+            border-radius: 8px;
+            padding: 21px;
+            margin: 23px 0;
+        }
+
+        .callout p:last-child,
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .highlight {
+            color: #122043;
+            font-weight: 700;
+        }
+
+        .grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(min(100%, 235px), 1fr)
+                );
+
+            gap: 15px;
+        }
+
+        .grid .card {
+            margin: 0;
+        }
+
+        .route {
+            font-weight: 700;
+            color: #005599;
+            text-align: center;
+            font-size: 1.13rem;
+            line-height: 1.8;
+        }
+
+        .steps {
+            padding-left: 24px;
+        }
+
+        .steps li {
+            margin: 7px 0;
+        }
+
+        a {
+            color: #075a9f;
+        }
+
+        a:hover {
+            text-decoration-thickness: 2px;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #122043;
+            outline-offset: 3px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 7px;
+            background: #416fc4;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .nav-back {
+            text-align: center;
+            margin: 36px 0 0;
+        }
+
+        .cover {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .muted {
+            font-size: 0.86rem;
+            line-height: 1.6;
+        }
+
+        .muted a {
+            overflow-wrap: anywhere;
+        }
+
+        .tagline {
+            font-size: 1.23rem;
+            font-weight: 700;
+            color: #122043;
+            line-height: 1.6;
+        }
+
+        .divider {
+            height: 1px;
+            background: #a9cbea;
+            margin: 32px 0;
+        }
+
+        @media (max-width: 480px) {
+
+            body {
+                padding: 8px;
+            }
+
+            .page {
+                padding: 28px 16px;
+                border-width: 3px;
+            }
+
+            .card,
+            .callout {
+                padding: 16px;
+            }
+
+            p,
+            li {
+                font-size: 1rem;
+            }
+
+        }
+
+    </style>
+
 </head>
+
+
 <body>
-<div id="homepage"
-     style="max-width:720px;
-            margin:0 auto;
-            padding:30px 20px 50px 20px;
-            font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-            background:linear-gradient(145deg,#c2ddf3,#f7f7f7);
-            border:4px solid #5ea8eed3;
-            border-radius:12px;
-            color:#222;">
 
-    <!-- HERO IMAGE -->
-    <div class="front-cover-cube-wrapper">
-    <img src="Cube.png"
-         alt="The Visual Structural Method"
-         style="max-width:100%;
-                height:auto;
-                border-radius:8px;">
-    <br><br>
+<main>
+
+    <!-- ================================= -->
+    <!-- HOMEPAGE -->
+    <!-- ================================= -->
+
+    <div class="page" id="homepage">
+
+        <!-- COVER IMAGE -->
+
+        <img
+            class="cover"
+            src="Cube.png"
+            alt="Visual Structural Method cube illustration">
+
+
+        <!-- WELCOME -->
+
+        <header class="intro" style="margin-top:28px;">
+
+            <h1>
+                Welcome to the Visual Structural Method™
+            </h1>
+
+            <p>
+                Learn to solve the 3x3 Cube by
+                recognizing structures, understanding
+                how pieces move, and building the
+                solution one step at a time.
+            </p>
+
+            <p>
+                Instead of concentrating on solving
+                speed, VSM encourages you to observe
+                the cube, understand what needs to
+                be done, and learn through practice.
+            </p>
+
+            <h3 class="tagline">
+                Foundation → Walls → Windows
+            </h3>
+
+        </header>
+
+
+        <!-- ================================= -->
+        <!-- NEW VISITORS -->
+        <!-- ================================= -->
+
+        <section id="new-visitors" class="callout">
+
+            <h2>
+                New Visitors Start Here
+            </h2>
+
+            <p>
+                If this is your first visit,
+                the following pages will introduce
+                you to VSM, explain how the method
+                works, and show you where to
+                explore its movements.
+            </p>
+
+            <ol class="steps">
+
+                <li>
+                    <a href="index.html#structural-method">
+                        A Gentle and Visual Way to Learn the Cube
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#learning-through-structure">
+                        Learning Through Structure
+                    </a>
+                </li>
+
+                <li>
+                    <a href="inside_vsm.html">
+                        Inside the Visual Structural Method
+                    </a>
+                </li>
+
+                <li>
+                    <a href="book_release.html">
+                        The Complete Learning System Coming Soon
+                    </a>
+                </li>
+
+                <li>
+                    <a href="experience-vsm_combined.html">
+                        Experience VSM Solving in 3D
+                    </a>
+                </li>
+
+                <li>
+                    <a href="book_release.html#front-cover">
+                        Book Cover Preview
+                    </a>
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- START HERE -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                🏠 Start Here
+            </h2>
+
+            <ul>
+
+                <li>
+                    <a href="index.html#structural-method">
+                        A Gentle and Visual Way to Learn the Cube
+                    </a>
+                </li>
+
+                <li>
+                    <a href="book_release.html">
+                        The Complete Learning System Coming Soon
+                    </a>
+                </li>
+
+                <li>
+                    <a href="book_release.html#front-cover">
+                        Book Cover Preview
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- UNDERSTANDING THE METHOD -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                🧩 Understanding the Method
+            </h2>
+
+            <ul>
+
+                <li>
+                    <a href="inside_vsm.html">
+                        Inside the Visual Structural Method
+                    </a>
+                </li>
+
+                <li>
+                    <a href="why-visual-patterns.html">
+                        Why Visual Pattern Moves Feel Natural
+                    </a>
+                </li>
+
+                <li>
+                    <a href="stress-free-learning.html">
+                        Stress-Free Learning
+                    </a>
+                </li>
+
+                <li>
+                    <a href="the-beauty-of-structure.html">
+                        The Beauty of Structure
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- HISTORY AND PHILOSOPHY -->
+        <!-- ================================= -->
+
+        <section id="history">
+
+            <h2>
+                📚 History and Philosophy
+            </h2>
+
+            <ul>
+
+                <li>
+                    <a href="vsm-revolution.html">
+                        The Structural Learning Revolution
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html#learning-through-structure">
+                        Learning Through Structure
+                    </a>
+                </li>
+
+                <li>
+                    <a href="a-return-to-1980.html">
+                        A Return to 1980
+                    </a>
+                </li>
+
+                <li>
+                    <a href="the-philosophy-of-the-visual-structural-method.html">
+                        The Philosophy of the Visual Structural Method
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- PRACTICE AND DEMONSTRATIONS -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                🎯 Practice and Demonstrations
+            </h2>
+
+            <ul>
+
+                <li>
+                    <a href="experience-vsm_combined.html">
+                        Experience VSM Solving in 3D
+                    </a>
+                </li>
+
+                <li>
+                    <a href="training-cube.html#training">
+                        Training Cube
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- ADDITIONAL RESOURCES -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                🌎 Additional Resources
+            </h2>
+
+            <ul>
+
+                <li>
+                    <a href="benefits-across-all-ages.html">
+                        Benefits Across All Ages
+                    </a>
+                </li>
+
+                <li>
+                    <a href="using-ai-to-explore-the-method.html">
+                        Using AI to Explore the Method
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- HOMEPAGE MESSAGE -->
+
+        <div class="callout center">
+
+            <p class="highlight">
+                Observe the structure.<br>
+                Understand the movement.<br>
+                Build with purpose.
+            </p>
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <footer class="muted">
+
+            © 2005–2026 Teckel. All rights reserved.
+
+            <br><br>
+
+            Visual Structural Method™ is an independently
+            developed instructional system created by
+            the author.
+
+            Original website and teaching materials
+            are protected by copyright. Unauthorized
+            use may infringe applicable rights.
+
+            <br><br>
+
+            This website uses the open-source
+            Twisty Player and cubing.js projects
+            for cube visualization and animation
+            playback.
+
+            Demonstration scrambles use tools from
+            the Twizzle ecosystem.
+
+            Consult each project's applicable
+            license and attribution requirements.
+
+        </footer>
+
     </div>
 
-    <!-- WELCOME -->
 
-    <div style="text-align:center; margin-top:25px;">
+    <!-- ================================= -->
+    <!-- A GENTLE AND VISUAL WAY TO LEARN -->
+    <!-- ================================= -->
 
-        <h1 style="font-size:2.2rem;
-                   color:#122043;
-                   margin-bottom:15px;
-                   line-height:1.15;">
-            Welcome to the Visual Structural Method™
-        </h1>
+    <div class="page" id="structural-method">
 
-        <p style="font-size:1.1rem;
-                  line-height:1.7;
-                  font-weight:600;
-                  color:#444;">
-            Learn the cube through structure, visual patterns,
-            and progressive building.
-        </p>
+        <header class="intro">
 
-        <p style="font-size:1.2rem;
-                  font-weight:700;
-                  color:#122043;">
-            Foundation → Walls → Windows
-        </p>
+            <h1>
+                A Gentle and Visual Way to Learn the Cube
+            </h1>
+
+            <p>
+                The Visual Structural Method™ helps
+                beginners learn through simple visual
+                rules, recurring movements, and
+                step-by-step practice.
+            </p>
+
+        </header>
+
+
+        <!-- ================================= -->
+        <!-- BUILDING THE STRUCTURE -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                See What Needs to Be Built
+            </h2>
+
+            <p>
+                Imagine building a small house.
+                You begin with a foundation,
+                build the walls, and finish
+                by completing the windows.
+            </p>
+
+            <p>
+                VSM uses a similar idea to
+                organize the cube-solving process.
+            </p>
+
+            <p>
+                Steps 1 and 2 build the
+                <strong>Foundation</strong>.
+
+                Steps 3 and 4 complete the
+                <strong>Walls</strong>.
+
+                Step 5 aligns the remaining
+                <strong>Windows</strong>.
+            </p>
+
+            <p>
+                Each completed structure provides
+                a starting point for the next
+                part of the solve.
+            </p>
+
+            <p>
+                As you work through the steps,
+                you learn to recognize what
+                has already been built,
+                what is still missing,
+                and what needs to be done next.
+            </p>
+
+            <p>
+                The goal is to understand
+                how the cube develops,
+                rather than simply remember
+                which turns to make.
+            </p>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- TOOLS BEHIND THE METHOD -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                The Tools Behind the Method
+            </h2>
+
+            <p>
+                VSM uses structural rules and
+                three core Visual Pattern Moves
+                to help learners build and
+                correct different parts
+                of the cube.
+            </p>
+
+            <p>
+                The structural rules help you
+                focus on the relevant layers
+                while protecting structures
+                that have already been completed.
+            </p>
+
+            <p>
+                Two important examples are
+                the <strong>L-Shape Rule</strong>
+                and the <strong>T-Shape Rule</strong>.
+
+                The book explains these rules
+                and how to apply them.
+            </p>
+
+            <p>
+                The Visual Pattern Moves are
+                used to correct pieces that
+                are not yet in their proper
+                positions.
+            </p>
+
+            <div class="callout">
+
+                <p>
+                    <strong>Structural Progression:</strong>
+                    Shows learners what needs
+                    to be built next.
+                </p>
+
+                <p>
+                    <strong>Visual Rules:</strong>
+                    Guide learners toward the
+                    relevant layers and help
+                    protect completed structures.
+                </p>
+
+                <p>
+                    <strong>Visual Pattern Moves:</strong>
+                    Make corrections by moving
+                    pieces through recognizable
+                    travel routes.
+                </p>
+
+                <p>
+                    <strong>Window Movements:</strong>
+                    Work together with the
+                    3-Turn Exchange learned
+                    in Step 4 to complete
+                    the final alignment.
+                </p>
+
+            </div>
+
+
+            <!-- VISUAL TRAVEL ROUTE -->
+
+            <h3>
+                Understanding the Travel Route
+            </h3>
+
+            <p>
+                Each core Visual Pattern Move
+                has its own recognizable route,
+                but the movements share
+                the same basic idea.
+            </p>
+
+            <p class="route">
+                Move Away → Make Correction → Return
+            </p>
+
+            <p>
+                First, part of the completed
+                structure is temporarily
+                moved away.
+            </p>
+
+            <p>
+                Next, the movement corrects
+                the pieces that need attention.
+            </p>
+
+            <p>
+                Finally, the displaced structure
+                is returned to its original
+                position while keeping
+                the intended correction.
+            </p>
+
+            <p>
+                Instead of trying to remember
+                every turn separately, learners
+                can observe where the pieces
+                travel and understand
+                why the movement is needed.
+            </p>
+
+            <p>
+                With practice, these travel
+                routes may become easier
+                to recognize and remember.
+            </p>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- FIVE STRUCTURAL STEPS -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                Five Structural Steps
+            </h2>
+
+            <p>
+                VSM divides the complete solution
+                into five steps.
+
+                Each step has a clear goal
+                and prepares the cube
+                for the next stage.
+            </p>
+
+
+            <!-- FOUNDATION -->
+
+            <div class="card">
+
+                <h3>
+                    Foundation
+                </h3>
+
+                <p>
+                    The first two steps build
+                    the Bottom Frame and Top Frame.
+
+                    Together, they establish
+                    the foundation and central
+                    pillar used to guide
+                    the remaining solve.
+                </p>
+
+                <p>
+                    <strong>
+                        Step 1: Bottom Frame
+                    </strong>
+                </p>
+
+                <p>
+                    Build the first corner frame
+                    to establish a stable
+                    starting structure.
+                </p>
+
+                <p>
+                    <strong>
+                        Step 2: Top Frame
+                    </strong>
+                </p>
+
+                <p>
+                    Build the Top Frame and
+                    align it with the Bottom Frame
+                    to complete the foundation
+                    and central pillar.
+                </p>
+
+            </div>
+
+
+            <!-- WALLS -->
+
+            <div class="card">
+
+                <h3>
+                    Walls
+                </h3>
+
+                <p>
+                    The next two steps build
+                    the wall structures around
+                    the completed foundation.
+                </p>
+
+                <p>
+                    <strong>
+                        Step 3: Top Wall and Bottom Wall
+                    </strong>
+                </p>
+
+                <p>
+                    Build the Top Wall and
+                    Bottom Wall around the
+                    central pillar while
+                    protecting the foundation.
+                </p>
+
+                <p>
+                    <strong>
+                        Step 4: Middle Wall
+                    </strong>
+                </p>
+
+                <p>
+                    Complete the Middle Wall
+                    and prepare the cube
+                    for the final window alignment.
+                </p>
+
+                <p>
+                    This step also introduces
+                    the 3-Turn Exchange,
+                    which is used again
+                    in Step 5.
+                </p>
+
+            </div>
+
+
+            <!-- WINDOWS -->
+
+            <div class="card">
+
+                <h3>
+                    Windows
+                </h3>
+
+                <p>
+                    The final step completes
+                    the remaining alignment
+                    of the cube.
+                </p>
+
+                <p>
+                    <strong>
+                        Step 5: Window Alignment
+                    </strong>
+                </p>
+
+                <p>
+                    Use simple Window Movements
+                    together with the 3-Turn
+                    Exchange learned in Step 4.
+                </p>
+
+                <p>
+                    These movements align
+                    the remaining windows
+                    while protecting the
+                    completed structure.
+                </p>
+
+                <p>
+                    When the final alignment
+                    is complete, the cube
+                    is solved.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BACK TO HOME -->
+
+        <div class="nav-back">
+
+            <a class="button"
+               href="index.html#new-visitors">
+                ← Back to Home
+            </a>
+
+        </div>
 
     </div>
 
-    <!-- NEW VISITORS -->
 
-    <div id="new-visitors" style="background:#f4f6fa;
-                border-left:5px solid #122043;
-                padding:20px;
-                border-radius:8px;
-                margin:35px 0;">
-        <h2 style="margin-top:0; color:#122043;">
-            New Visitors Start Here
-        </h2>
+    <!-- ================================= -->
+    <!-- LEARNING THROUGH STRUCTURE -->
+    <!-- ================================= -->
 
-        <ol style="line-height:1.8;">
-            <li><a href="index.html#structural-method">A Gentle and Visual Way to Learn the Cube</a></li>
-            <li><a href="index.html#learning-through-structure">Learning Through Structure</a></li>
-            <li><a href="index.html#inside-vsm">Inside the Visual Structural Method</a></li>
-            <li><a href="index.html#book-release">The Complete Learning System Coming Soon</a></li>
-            <li><a href="experience-vsm_combined.html ">Experience VSM Solving in 3D</a></li>
-            <li><a href="index.html#front-cover">Book Cover Preview</a></li>
-        </ol>
+    <div class="page" id="learning-through-structure">
+
+        <header class="intro">
+
+            <h1>
+                Learning Through Structure
+            </h1>
+
+            <p class="highlight">
+                The Educational Philosophy Behind VSM
+            </p>
+
+            <p>
+                Learn to observe what is present,
+                recognize what is missing,
+                protect completed work,
+                and build toward the solution.
+            </p>
+
+        </header>
+
+
+        <!-- IMAGE -->
+
+        <section class="center">
+
+            <img
+                class="cover"
+                src="Cube.png"
+                alt="Visual Structural Method cube illustration"
+                style="max-width:440px; margin:auto;">
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- CENTRAL QUESTION -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                The Central Question
+            </h2>
+
+            <p>
+                When looking at a scrambled cube,
+                beginners may find it difficult
+                to know where to begin.
+            </p>
+
+            <p>
+                VSM helps learners approach
+                this problem by asking
+                a simple question:
+            </p>
+
+            <div class="callout">
+
+                <p class="center tagline">
+                    What has already been built,
+                    what is missing, and
+                    what should I build next?
+                </p>
+
+            </div>
+
+            <p>
+                These questions encourage
+                learners to look at the cube
+                as one connected structure.
+            </p>
+
+            <p>
+                Rather than concentrating
+                on individual colors alone,
+                learners begin recognizing
+                how pieces belong together
+                and how they form
+                larger structures.
+            </p>
+
+            <p>
+                As each stage is completed,
+                the developing structure
+                provides a reference
+                for the next step.
+            </p>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- OBSERVATION CYCLE -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                Observe → Identify → Protect → Build
+            </h2>
+
+            <p>
+                Before making a movement,
+                learners are encouraged
+                to examine the cube
+                and understand what
+                needs to be done.
+            </p>
+
+            <ol class="steps">
+
+                <li>
+                    <strong>Observe:</strong>
+
+                    Look at the current
+                    structure and recognize
+                    which parts are complete.
+                </li>
+
+                <li>
+                    <strong>Identify:</strong>
+
+                    Find the missing pieces
+                    or relationships needed
+                    to complete the next
+                    structural objective.
+                </li>
+
+                <li>
+                    <strong>Protect:</strong>
+
+                    Use the appropriate visual
+                    rules to focus on the
+                    relevant layers while
+                    protecting completed work.
+                </li>
+
+                <li>
+                    <strong>Build:</strong>
+
+                    Apply the required movements
+                    to place or correct pieces
+                    and develop the next structure.
+                </li>
+
+            </ol>
+
+            <p>
+                This process is repeated
+                as the cube develops
+                through its solving stages.
+            </p>
+
+            <p>
+                With practice, learners
+                may begin to recognize
+                the next objective
+                more naturally.
+            </p>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- LEARNING OPPORTUNITIES -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                What the Approach Encourages
+            </h2>
+
+            <p>
+                Learning VSM involves more
+                than following the movements.
+
+                Learners are encouraged
+                to observe, think,
+                experiment, and understand
+                how the cube works.
+            </p>
+
+            <div class="grid">
+
+
+                <!-- VISUAL UNDERSTANDING -->
+
+                <div class="card">
+
+                    <h3>
+                        Visual Understanding
+                    </h3>
+
+                    <p>
+                        Observe how individual
+                        pieces relate to one
+                        another and how they
+                        form completed structures.
+                    </p>
+
+                </div>
+
+
+                <!-- SPATIAL THINKING -->
+
+                <div class="card">
+
+                    <h3>
+                        Spatial Thinking
+                    </h3>
+
+                    <p>
+                        Learn to see the cube
+                        as a three-dimensional
+                        structure in which
+                        different parts
+                        work together.
+                    </p>
+
+                </div>
+
+
+                <!-- PURPOSEFUL MOVEMENTS -->
+
+                <div class="card">
+
+                    <h3>
+                        Purposeful Movement
+                    </h3>
+
+                    <p>
+                        Understand why a movement
+                        is needed, what it changes,
+                        and how it helps complete
+                        the intended structure.
+                    </p>
+
+                </div>
+
+
+                <!-- CONFIDENCE -->
+
+                <div class="card">
+
+                    <h3>
+                        Confidence Through Practice
+                    </h3>
+
+                    <p>
+                        Practice individual
+                        structures and recognize
+                        progress as each
+                        stage is completed.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- LEARN WITHOUT A RACE -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                Learning Without a Race
+            </h2>
+
+            <p>
+                VSM is designed for learning
+                and understanding rather than
+                speedcubing.
+            </p>
+
+            <p>
+                There is no need to rush
+                through the five steps.
+            </p>
+
+            <p>
+                Learners can take time to
+                observe a movement, study
+                a diagram, or practice
+                a particular structure
+                until it becomes familiar.
+            </p>
+
+            <p>
+                One useful feature of VSM
+                is the ability to practice
+                individual structures
+                independently.
+            </p>
+
+            <p>
+                By scrambling and rebuilding
+                a particular structure,
+                learners can repeat the
+                same learning objective
+                without performing a complete
+                solve every time.
+            </p>
+
+            <p>
+                This allows learners to
+                concentrate on the parts
+                they want to understand
+                more clearly.
+            </p>
+
+            <div class="callout center">
+
+                <p class="highlight">
+                    Learning is not a race.
+                </p>
+
+                <p>
+                    Take your time,
+                    observe carefully,
+                    and enjoy discovering
+                    how the cube works.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- WHO MAY ENJOY VSM -->
+        <!-- ================================= -->
+
+        <section>
+
+            <h2>
+                Who May Enjoy Learning This Way?
+            </h2>
+
+            <p>
+                People approach puzzles
+                with different interests
+                and learning preferences.
+            </p>
+
+            <p>
+                VSM offers a visual
+                learning approach that
+                may appeal to those
+                who enjoy understanding
+                how things work.
+            </p>
+
+            <div class="grid">
+
+
+                <!-- CHILDREN -->
+
+                <div class="card">
+
+                    <h3>
+                        Children and Families
+                    </h3>
+
+                    <p>
+                        Explore a hands-on
+                        puzzle together.
+
+                        Observe how pieces
+                        move, recognize
+                        patterns, and enjoy
+                        learning through
+                        discovery.
+                    </p>
+
+                </div>
+
+
+                <!-- EDUCATORS -->
+
+                <div class="card">
+
+                    <h3>
+                        Teachers and Educators
+                    </h3>
+
+                    <p>
+                        Use the cube as
+                        a practical activity
+                        for discussing patterns,
+                        structures, observation,
+                        and problem-solving.
+                    </p>
+
+                </div>
+
+
+                <!-- ADULT BEGINNERS -->
+
+                <div class="card">
+
+                    <h3>
+                        Adult and Senior Beginners
+                    </h3>
+
+                    <p>
+                        Learn through clear
+                        visual objectives
+                        and practice at
+                        a comfortable pace
+                        without focusing
+                        on solving speed.
+                    </p>
+
+                </div>
+
+
+                <!-- CURIOUS LEARNERS -->
+
+                <div class="card">
+
+                    <h3>
+                        Curious Learners
+                    </h3>
+
+                    <p>
+                        Explore a different
+                        way of understanding
+                        cube movements and
+                        discover how pieces
+                        form larger structures.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- CLOSING MESSAGE -->
+        <!-- ================================= -->
+
+        <section class="callout center">
+
+            <p class="tagline">
+                The goal is not to memorize
+                more patterns.
+                <br><br>
+                The goal is to learn to see them.
+            </p>
+
+            <p class="highlight">
+                The cube is the learning tool.
+                <br>
+                Structural understanding
+                is the lesson.
+            </p>
+
+        </section>
+
+
+        <!-- BACK TO HOME -->
+
+        <div class="nav-back">
+
+            <a class="button"
+               href="index.html#new-visitors">
+                ← Back to Home
+            </a>
+
+        </div>
 
     </div>
 
-    <!-- START HERE -->
-
-    <section style="margin-bottom:35px;">
-
-        <h2 style="color:#122043;">🏠 Start Here</h2>
-
-        <ul style="line-height:2;">
-            <li><a href="index.html#structural-method">A Gentle and Visual Way to Learn the Cube</a></li>
-            <li><a href="index.html#book-release">The Complete Learning System Coming Soon</a></li>
-            <li><a href="index.html#front-cover">Book Cover Preview</a></li>
-        </ul>
-
-    </section>
-
-    <!-- UNDERSTANDING -->
-
-    <section style="margin-bottom:35px;">
-
-        <h2 style="color:#122043;">🧩 Understanding the Method</h2>
-
-        <ul style="line-height:2;">
-            <li><a href="index.html#inside-vsm">Inside the Visual Structural Method</a></li>
-            <li><a href="why-visual-patterns.html">Why Visual Pattern Moves Feel Natural</a></li>
-            <li><a href="stress-free-learning.html">Stress-Free Learning</a></li>
-            <li><a href="the-beauty-of-structure.html">The Beauty of Structure</a></li>
-        </ul>
-
-    </section>
-
-    <!-- HISTORY -->
-
-    <section id="history" style="margin-bottom:35px;">
-
-        <h2 style="color:#122043;">📚 History and Philosophy</h2>
-
-        <ul style="line-height:2;">
-            <li><a href="vsm-revolution.html">The Structural Learning Revolution</a></li>
-            <li><a href="index.html#learning-through-structure">Learning Through Structure</a></li>
-            <li><a href="a-return-to-1980.html">A Return to 1980</a></li>
-            <li><a href="the-philosophy-of-the-visual-structural-method.html">The Philosophy of the Visual Structural Method</a></li>
-
-        </ul>
-
-    </section>
-
-    <!-- PRACTICE -->
-    <section style="margin-bottom:35px;">
-
-        <h2 style="color:#122043;">🎯 Practice and Demonstrations</h2>
-
-        <ul style="line-height:2;">
-            <li><a href="experience-vsm_combined.html">Experience VSM Solving in 3D</a></li>
-            <li><a href="training-cube.html">Training Cube</a></li>
-        </ul>
-
-    </section>
-
-    <!-- RESOURCES -->
-
-    <section style="margin-bottom:35px;">
-
-        <h2 style="color:#122043;">🌎 Additional Resources</h2>
-
-        <ul style="line-height:2;">
-            <li><a href="benefits-across-all-ages.html">Benefits Across All Ages</a></li>
-            <li><a href="using-ai-to-explore-the-method.html">Using AI to Explore the Method</a></li>
-        </ul>
-
-    </section>
-
-    <!-- FOOTER MESSAGE -->
-
-    <div style="background:#f4f6fa;
-                padding:24px;
-                border-radius:8px;
-                text-align:center;">
-
-        <p style="font-size:1.1rem;
-                  line-height:1.7;
-                  font-weight:600;
-                  margin:0;">
-            A visual structural learning system designed to help learners
-            understand the cube through structure, visual patterns,
-            and progressive building.
-        </p>
-
-    </div>
-
-<p style="text-align:left; font-size: 11px; margin-top:20px;">
-© 2005-2026 Teckel. All rights reserved.<br/>
-Visual Structural Method™ is an independently developed instructional system created by the author. All original text, diagrams, images, graphics, educational content, visual presentations, instructional layouts, website content, and teaching materials are protected by copyright. Unauthorized reproduction, distribution, recording, republication, or commercial use is prohibited.
-<br/><br/>
-This website uses the open source Twisty Player and cubing.js projects for cube visualization and animation playback. Demonstration scrambles are generated using the Twizzle tools within the cubing.js ecosystem. Twizzle, Twisty Player, and cubing.js are used in accordance with their applicable MPL-2.0 and GPL-3.0 open source license terms.
-</p>
-</div>
-
-<div id="structural-method"
-    style="max-width:720px;
-        margin:30px 0px 0px 0px;
-        padding:50px 20px;
-        font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-        font-size:1.15rem;
-        line-height:1.7;
-        font-weight:600;
-        background:linear-gradient(225deg,#c2ddf3,#f7f7f7);
-        border:4px solid #5ea8eed3;
-        border-radius:12px;
-        color:#222;">
-
-<section style="color:#005599; margin-bottom:50px;">
-
-<h1 style="font-size:2.2rem;
-            line-height:1.15;
-            margin-bottom:20px;
-            text-align:center;
-            font-weight:700;">
-    A Gentle and Visual Way to Learn the Cube
-</h1>
-
-<p style="margin-bottom:15px;">
-    Learn the cube through structure, visual rules, and a small number of Visual Pattern Moves rather than relying on large collections of case-specific solutions.
-</p>
-
-<p style="margin-bottom:15px;">
-    VSM teaches the rules and structural principles behind the solve, enabling learners to understand how pieces move and how cube structures are built. Rather than simply following a sequence of moves, learners develop understanding through guided practice, visual observation, and repeated structural actions. Each stage builds on the previous one, reinforcing earlier concepts while introducing new structural objectives.
-</p>
-
-<p style="margin-bottom:15px;">
-    The Visual Structural Method™ is a Structure-First learning system organized into progressive learning stages through <strong>Foundation → Walls → Windows</strong>. Think of it as building a house. First, you create a stable Foundation. Next, you build the Walls. Finally, you complete the Windows. This is not simply a teaching analogy. It is the actual solving methodology used throughout the method. Each completed structure becomes the guide for the next stage, allowing learners to see what has been built, what remains to be built, and what comes next.
-</p>
-
-<p style="margin-bottom:15px;">
-    Learners can replay the solved demonstrations and watch the cube structure grow step by step, just like watching a house being built. Each stage reinforces the concepts learned in the previous stage while introducing the next structural objective. Rather than focusing on memorizing movement sequences, learners observe how pieces travel through the structure, how patterns develop, and how completed structures guide the next stage of the solve. As understanding grows, memorization becomes less important because the structure itself becomes the guide.
-</p>
-
-</section>
-
-
-<!-- HOW IT WORKS -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="font-size:1.9rem;
-            line-height:1.3;
-            text-align:center;
-            color:#005599;
-            margin-bottom:25px;">
-    The Visual Structural Method™
-</h2>
-
-<p>
-    The Visual Structural Method™ is built around just three Visual Pattern Moves and three simple visual rules: the <strong>L-Shape Rule</strong>, <strong>n-Shape Rule</strong>, and <strong>T-Shape Rule</strong>. Together, they simplify the solving process and make the cube easier to understand and more approachable for beginners.
-</p>
-
-<p>
-    Unlike traditional algorithm-based approaches, the Visual Pattern Moves act as structural correction tools. Each movement temporarily moves a solved structure away, corrects the unsolved pieces, and then returns the solved structure to its original position. Learners can clearly see what leaves, what changes, and what returns.
-</p>
-
-<p>
-    Every Visual Pattern Move follows the same visual journey:
-    <strong>Solved Structure → Move Away → Correct → Return → Structure Restored</strong>.
-    Because the route remains consistent, learners gradually understand how pieces travel through the cube and how completed structures remain protected throughout the solve.
-</p>
-
-<p>
-    As you solve, the cube grows naturally step by step, much like building a small house. Each completed structure supports the next through <strong>Foundation → Walls → Windows</strong>. Rather than memorizing large collections of cases, learners observe how structures grow, how pieces travel, and how the cube gradually takes shape. Over time, the structure itself becomes the guide.
-</p>
-
-</section>
-
-
-<!-- FIVE STEPS -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="font-size:1.9rem;
-            line-height:1.3;
-            color:#005599;
-            margin-bottom:20px;">
-    Five Structural Steps
-</h2>
-
-<p>
-    The Visual Structural Method combines two complementary solving
-    approaches. Steps 1, 3, and 5 are rule-based steps that build, align,
-    and protect the cube's structure. Steps 2 and 4 use visual pattern
-    moves to make structural corrections while safely restoring completed
-    structures.
-</p>
-
-
-<!-- FOUNDATION -->
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-top:20px;">
-
-    <h3 style="font-size:1.45rem;
-               line-height:1.3;
-               color:#005599;">
-        Foundation
-    </h3>
-
-    <p>
-        Build the Bottom Frame and Top Frame. Together they form a stable
-        foundation and central pillar that guide the rest of the solve.
-    </p>
-
-    <strong>Step 1: Bottom Frame</strong>
-
-    <p>
-        Build the first part of the foundation and establish the structural
-        base of the cube.
-    </p>
-
-    <strong>Step 2: Top Frame</strong>
-
-    <p>
-        Complete the foundation by building and aligning the Top Frame with
-        the Bottom Frame.
-    </p>
-
-</div>
-
-
-<!-- WALLS -->
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-top:20px;">
-
-    <h3 style="font-size:1.45rem;
-               line-height:1.3;
-               color:#005599;">
-        Walls
-    </h3>
-
-    <p>
-        Build and align the Top Wall, Bottom Wall, and Middle Wall while
-        protecting the completed foundation and central pillar.
-    </p>
-
-    <strong>Step 3: Top Wall and Bottom Wall</strong>
-
-    <p>
-        Build the first walls around the central pillar while protecting the
-        completed foundation.
-    </p>
-
-    <strong>Step 4: Middle Wall</strong>
-
-    <p>
-        Complete the wall structure and prepare the cube for the final window
-        alignment.
-    </p>
-
-</div>
-
-
-<!-- WINDOWS -->
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-top:20px;">
-
-    <h3 style="font-size:1.45rem;
-               line-height:1.3;
-               color:#005599;">
-        Windows
-    </h3>
-
-    <p>
-        Complete the final window alignment while protecting the completed
-        foundation and wall structure.
-    </p>
-
-    <strong>Step 5: Window Alignment</strong>
-
-    <p>
-        Step 5 uses the Center Rule together with the Step 3 Rule to align
-        the remaining windows. Both rules preserve the completed structure
-        while the final windows are brought into alignment.
-    </p>
-
-</div>
-
-</section>
-
-
-<!-- BENEFITS -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="font-size:1.9rem;
-            line-height:1.3;
-            color:#210e52;
-            margin-bottom:20px;">
-    Why Learners Love This Method
-</h2>
-
-<ul style="line-height:1.8;">
-    <li>Learning through structural understanding</li>
-    <li>Structural pattern recognition</li>
-    <li>Visual learning over symbolic notation</li>
-    <li>3D cube diagrams with directional arrows and rotation angles</li>
-    <li>Only three visual pattern moves</li>
-    <li>Practice any step independently</li>
-    <li>Learn individual steps without restarting the entire solve</li>
-    <li>Clear structural progression from start to finish</li>
-    <li>Designed for beginners, parents, and educators</li>
-</ul>
-
-<p>
-    The cube remains readable throughout the solve. By following the
-    structure protection rules, learners can continue from new structural
-    patterns instead of relying on blind repetition or restarting their
-    progress.
-</p>
-
-<p>
-    The Visual Structural Method is designed for learning rather than
-    speedcubing. It helps learners understand the cube as a structure
-    rather than a collection of formulas, creating a calm and
-    confidence-building learning experience.
-</p>
-
-</section>
-
-
-<!-- BACK TO HOME -->
-
-<div style="text-align:center; margin-top:30px;">
-
-<a href="index.html#new-visitors"
-    style="display:inline-block;
-            padding:8px 16px;
-            font-size:1rem;
-            font-weight:600;
-            line-height:1.5;
-            color:#effaa7;
-            background:#6c95ed;
-            border-radius:6px;
-            text-decoration:none;">
-    ← Back to Home
-</a>
-
-</div>
-
-</div>
-
-
-<div id="learning-through-structure"
-style="max-width:720px;
-margin-top:30px;
-padding:50px 20px;
-font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-background:linear-gradient(145deg,#c2ddf3,#f7f7f7);
-border:4px solid #5ea8eed3;
-border-radius:12px;
-color:#222;">
-
-<!-- HEADER -->
-
-<section style="text-align:center; margin-bottom:50px;">
-
-<h1 style="
-font-size:2.2rem;
-line-height:1.15;
-margin-bottom:20px;
-font-weight:700;
-color:#122043;">
-
-Learning Through Structure
-
-</h1>
-
-<p style="
-font-size:1.25rem;
-font-weight:700;
-color:#005599;
-margin-bottom:25px;">
-
-The Educational Philosophy Behind the Visual Structural Method™
-
-</p>
-
-<p style="
-font-size:1.1rem;
-line-height:1.7;
-font-weight:600;
-color:#444;">
-
-The Visual Structural Method teaches more than cube solving.
-It teaches learners to observe structure, recognize what is
-missing, protect completed work, and build toward completion.
-
-</p>
-
-<p style="
-font-size:1.2rem;
-font-weight:700;
-color:#122043;">
-
-See The Structure → Know What Is Missing → Build Until Complete
-
-</p>
-
-</section>
-
-<!-- IMAGE -->
-
-<section style="margin-bottom:50px;">
-
-<div class="responsive-steps">
-
-<img src="Cube.png"
-alt="Visual Structural Method progression"
-class="responsive-steps-image">
-
-</div>
-
-</section>
-
-<!-- CENTRAL IDEA -->
-
-<section style="margin-bottom:50px;">
-
-<div style="
-background:#f4f6fa;
-border-left:5px solid #122043;
-padding:20px;
-border-radius:8px;">
-
-<h2 style="
-margin-top:0;
-color:#122043;">
-
-The Central Idea
-
-</h2>
-
-<p>
-Most solving methods encourage learners to ask:
-</p>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-color:#122043;">
-
-Which algorithm should I use?
-
-</p>
-
-<p>
-The Visual Structural Method encourages a different question:
-</p>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-color:#122043;">
-
-What structure has already been built, what is missing, and what should I build next?
-
-</p>
-
-</div>
-
-</section>
-
-<!-- KNOWING WHAT IS MISSING -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;
-margin-bottom:20px;">
-
-Knowing What Is Missing
-
-</h2>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-Many solving methods focus on identifying a cube pattern and
-remembering the corresponding algorithm. The Visual Structural
-Method focuses on understanding the structure itself.
-
-</p>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-Rather than asking "Which algorithm should I use?",
-learners are encouraged to ask:
-
-</p>
-
-<p style="
-font-size:1.18rem;
-font-weight:700;
-text-align:center;
-color:#122043;">
-
-What has already been built?<br><br>
-
-What is missing?<br><br>
-
-Where does it belong?<br><br>
-
-How can I complete it without disturbing the existing structure?
-
-</p>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-This shifts the learning experience from algorithm-driven solving
-to structure-driven construction.
-
-</p>
-
-</section>
-
-<!-- LEARNING THROUGH CONSTRUCTION -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;
-margin-bottom:20px;">
-
-Learning Through Construction
-
-</h2>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-The Visual Structural Method approaches the cube much like
-constructing a house. Each stage creates the structural
-foundation needed for the next stage.
-
-</p>
-
-<p style="
-font-size:1.3rem;
-font-weight:700;
-text-align:center;
-color:#122043;">
-
-Foundation → Walls → Windows
-
-</p>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-You always know what has already been completed and what remains
-unfinished. The learner knows what to do next because the structure
-reveals what remains incomplete.
-
-</p>
-
-</section>
-
-<!-- BENEFITS -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;
-margin-bottom:25px;">
-
-Educational Benefits
-
-</h2>
-
-<div style="
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:18px;">
-
-<div style="background:#f4f6fa;padding:20px;border-radius:8px;">
-<h3 style="color:#122043;">Visual Understanding</h3>
-<p>Understand how pieces relate to one another within a complete structure.</p>
-</div>
-
-<div style="background:#f4f6fa;padding:20px;border-radius:8px;">
-<h3 style="color:#122043;">Observation Skills</h3>
-<p>Recognize what is missing before taking action.</p>
-</div>
-
-<div style="background:#f4f6fa;padding:20px;border-radius:8px;">
-<h3 style="color:#122043;">Structural Thinking</h3>
-<p>Understand how smaller structures combine into a larger system.</p>
-</div>
-
-<div style="background:#f4f6fa;padding:20px;border-radius:8px;">
-<h3 style="color:#122043;">Confidence Building</h3>
-<p>See visible progress through structural milestones.</p>
-</div>
-
-</div>
-
-</section>
-
-<!-- THREE CORE PRINCIPLES -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;
-margin-bottom:25px;">
-
-Three Core Principles
-
-</h2>
-
-<div style="
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:18px;">
-
-<div style="background:#f4f6fa;padding:20px;border-radius:8px;">
-<h3 style="color:#122043;">Think In 3D Structures</h3>
-<p>See the cube as one complete three-dimensional structure rather than six separate faces.</p>
-</div>
-
-<div style="background:#f4f6fa;padding:20px;border-radius:8px;">
-<h3 style="color:#122043;">Recognize What Is Missing</h3>
-<p>Understand what has already been completed and identify what still needs to be built.</p>
-</div>
-
-<div style="background:#f4f6fa;padding:20px;border-radius:8px;">
-<h3 style="color:#122043;">Move With Purpose</h3>
-<p>Every movement serves a structural objective: building, correcting, or protecting.</p>
-</div>
-
-</div>
-
-</section>
-
-<!-- OBSERVATION CYCLE -->
-
-<section style="margin-bottom:50px;">
-
-<div style="
-background:#f4f6fa;
-padding:22px;
-border-radius:8px;">
-
-<h2 style="
-margin-top:0;
-color:#122043;">
-
-The Observation Cycle
-
-</h2>
-
-<p style="font-weight:600;">
-
-Before making a movement, learners are encouraged to:
-
-</p>
-
-<p style="
-font-size:1.2rem;
-font-weight:700;
-text-align:center;
-color:#122043;">
-
-Observe → Identify → Protect → Build
-
-</p>
-
-<ul style="line-height:1.9;">
-
-<li>Observe the existing structure.</li>
-
-<li>Identify what is missing.</li>
-
-<li>Protect completed structures.</li>
-
-<li>Build the missing structure.</li>
-
-</ul>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-The learner knows what to do next because the structure
-reveals what remains incomplete.
-
-</p>
-
-</div>
-
-</section>
-
-<!-- VISUAL PATTERNS -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;">
-
-Why Visual Patterns Matter
-
-</h2>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-The goal is not to memorize more patterns.
-
-The goal is to learn to see them.
-
-</p>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-Visual Pattern Moves help learners understand the structural
-effect of a movement rather than simply remembering a sequence.
-
-</p>
-
-</section>
-
-<!-- PROBLEM SOLVING -->
-
-<section style="margin-bottom:50px;">
-
-<div style="
-background:#f4f6fa;
-border-left:5px solid #122043;
-padding:20px;
-border-radius:8px;">
-
-<h2 style="color:#122043;">
-An Important Problem-Solving Principle
-</h2>
-
-<h3 style="color:#005599;">
-Make Progress Without Destroying What You Have Already Built
-</h3>
-
-<p>
-One of the most important concepts in VSM is learning how
-to make progress without damaging completed structures.
-</p>
-
-<p>
-As the cube develops, learners work on unfinished sections
-while protecting the foundation, walls, and other completed
-parts of the structure.
-</p>
-
-<p style="
-font-size:1.3rem;
-font-weight:700;
-text-align:center;
-color:#122043;">
-
-Build What Is Missing.<br>
-Protect What Is Complete.
-
-</p>
-
-<p>
-The same principle appears in engineering, architecture,
-construction, software development, design, and everyday
-problem solving.
-</p>
-
-</div>
-
-</section>
-
-<!-- RETENTION -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;">
-
-Why The Learning Often Stays With You
-
-</h2>
-
-<div style="
-background:#f4f6fa;
-padding:22px;
-border-radius:8px;
-text-align:center;">
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-color:#122043;">
-
-Algorithm-Based Learning:<br>
-Remember What To Do.
-
-</p>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-color:#122043;">
-
-Structure-Based Learning:<br>
-Understand Why And Know What To Do Next.
-
-</p>
-
-</div>
-
-</section>
-
-<!-- PARENTS -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;">
-
-Why Parents And Educators Appreciate It
-
-</h2>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-text-align:center;
-color:#122043;">
-
-No Rush.<br>
-No Fear.<br>
-No Pressure.
-
-</p>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-text-align:center;
-color:#122043;">
-
-Learn → Practice → Recognize → Master
-
-</p>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-Learners progress one stage at a time, can practice
-individual steps independently, and are not required to
-restart the entire solve whenever they make a mistake.
-
-</p>
-
-</section>
-
-<!-- HISTORY -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;">
-
-A Method Born From Curiosity And Independent Thinking
-
-</h2>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-The Visual Structural Method was first explored independently
-by a fourteen-year-old learner without books, tutorials,
-notation systems, or external guidance.
-
-</p>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-Through observation, experimentation, and a simple insight
-that the cube could be understood like a house under
-construction, the method gradually evolved into a structured
-visual learning system.
-
-</p>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-Over decades of refinement, the original structural ideas
-remained unchanged while the teaching approach became
-clearer, more accessible, and more beginner-friendly.
-
-</p>
-
-</section>
-
-<!-- FINAL MESSAGE -->
-
-<section style="
-background:#f4f6fa;
-border-left:5px solid #122043;
-border-radius:8px;
-padding:24px;
-text-align:center;">
-
-<p style="
-font-size:1.3rem;
-font-weight:700;
-color:#122043;">
-
-Don't Move The Cube Because You Memorized What To Do.
-
-</p>
-
-<p style="
-font-size:1.3rem;
-font-weight:700;
-color:#122043;">
-
-Move The Cube Because You Understand What Needs To Be Built.
-
-</p>
-
-<br>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-color:#005599;">
-
-The Cube Is The Learning Tool.<br><br>
-
-Structural Understanding Is The Lesson.
-
-</p>
-
-<br>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-color:#122043;">
-
-See The Structure.<br>
-Know What Is Missing.<br>
-Build Until Complete.
-
-</p>
-
-</section>
-<br><br>
-
-<!-- WHO IS THIS METHOD FOR? -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="
-font-size:1.8rem;
-color:#122043;
-margin-bottom:20px;">
-
-Who Is This Method For?
-
-</h2>
-
-<p style="
-font-size:1.05rem;
-line-height:1.7;
-font-weight:600;">
-
-The Visual Structural Method was designed for learners who prefer
-understanding over memorization and visual structure over long
-sequences of algorithms.
-
-</p>
-
-<div style="
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:18px;">
-
-<div style="
-background:#f4f6fa;
-padding:20px;
-border-radius:8px;">
-
-<h3 style="
-margin-top:0;
-color:#122043;">
-
-Children
-
-</h3>
-
-<p>
-Young learners can follow visible structures, recognize
-patterns, and build confidence through progressive success.
-</p>
-
-</div>
-
-<div style="
-background:#f4f6fa;
-padding:20px;
-border-radius:8px;">
-
-<h3 style="
-margin-top:0;
-color:#122043;">
-
-Parents and Families
-
-</h3>
-
-<p>
-Parents can learn alongside their children and share a
-structured learning experience built around observation,
-practice, and discovery.
-</p>
-
-</div>
-
-<div style="
-background:#f4f6fa;
-padding:20px;
-border-radius:8px;">
-
-<h3 style="
-margin-top:0;
-color:#122043;">
-
-Teachers and Educators
-
-</h3>
-
-<p>
-Educators may appreciate the method's emphasis on visual
-learning, structural thinking, observation, and purposeful
-problem solving.
-</p>
-
-</div>
-
-<div style="
-background:#f4f6fa;
-padding:20px;
-border-radius:8px;">
-
-<h3 style="
-margin-top:0;
-color:#122043;">
-
-Adult Beginners
-
-</h3>
-
-<p>
-Adults who have been discouraged by traditional methods can
-learn through structure, understanding, and progressive
-building.
-</p>
-
-</div>
-
-<div style="
-background:#f4f6fa;
-padding:20px;
-border-radius:8px;">
-
-<h3 style="
-margin-top:0;
-color:#122043;">
-
-Senior Learners
-
-</h3>
-
-<p>
-Many senior learners enjoy the calm pace, visual
-understanding, and step-by-step progression offered by the
-method.
-</p>
-
-</div>
-
-<div style="
-background:#f4f6fa;
-padding:20px;
-border-radius:8px;">
-
-<h3 style="
-margin-top:0;
-color:#122043;">
-
-Lifelong Learners
-
-</h3>
-
-<p>
-Anyone who enjoys understanding how things work may find the
-Visual Structural Method a rewarding and meaningful way to
-explore the cube.
-</p>
-
-</div>
-
-</div>
-
-<p style="
-font-size:1.15rem;
-font-weight:700;
-text-align:center;
-color:#122043;
-margin-top:30px;">
-
-You Do Not Need To Be Fast.<br>
-You Do Not Need To Be Gifted.<br>
-You Simply Need The Opportunity To Learn.
-
-</p>
-
-</section>
-
-
-<div style="text-align:center; margin-top:25px;">
-
-<a href="index.html#new-visitors"
-style="
-display:inline-block;
-padding:8px 16px;
-font-size:14px;
-font-weight:600;
-color:#effaa7;
-background:#6c95ed;
-border-radius:6px;
-text-decoration:none;">
-
-← Back To Home
-
-</a>
-</div>
-</div>
-
-<div id="inside-vsm" 
-style="max-width:720px;
-    margin-top: 30px;
-    padding:50px 20px;
-    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-    background:linear-gradient(145deg,#c2ddf3,#f7f7f7);
-    border:4px solid #5ea8eed3;
-    border-radius:12px;
-    color:#333;">
-
-<!-- HEADER -->
-
-<section style="text-align:center; margin-bottom:50px;">
-
-<h1 style="font-size:2.2rem;
-            line-height:1.15;
-            margin-bottom:20px;
-            font-weight:700;
-            color:#122043;">
-    Inside the Visual Structural Method™
-</h1>
-
-<p style="font-size:1.1rem;
-            line-height:1.7;
-            font-weight:600;
-            color:#444;">
-    The Visual Structural Method teaches cube solving through structural
-    recognition, visual understanding, and progressive building.
-    Learners follow a clear pathway from Foundation to Walls to Windows,
-    allowing the cube to develop in a predictable and understandable way.
-</p>
-
-<p style="font-size:1.1rem;
-            line-height:1.7;
-            font-weight:700;
-            color:#444;">
-    Learners can see what comes next because each completed stage creates the structural cues needed for the next step. The growing structure becomes the guide for the solve.
-</p>
-
-<h2 style="font-size:1.6rem;
-            color:#122043;
-            margin-bottom:25px;">
-    Structure-First Learning
-</h2>
-<p style="font-size:1.1rem;
-            line-height:1.7;
-            font-weight:700;
-            color:#444;">
-    The Visual Structural Method™ follows a <b>Structure-First</b> approach. Rather than focusing on isolated pieces or case recognition, learners progressively build and protect a visible structure. The solve develops through Foundation → Walls → Windows, allowing learners to see what has been completed, what remains to be built, and what comes next.
-</p>
-
-</section>
-
-<!-- FOUNDATION PRINCIPLES -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="font-size:1.8rem;
-            color:#122043;
-            margin-bottom:25px;">
-    Foundation Principles
-</h2>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-bottom:20px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        Building on Structure
-    </h3>
-
-    <p style="line-height:1.7;">
-        Learning begins with a stable corner frame and progressively
-        builds the remaining pieces around it. The developing structure
-        serves as a visual guide, helping learners recognize
-        relationships, understand movement, and see how each step
-        contributes to the completed cube.
-    </p>
-
-</div>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-bottom:20px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        A Simple House-Building Model
-    </h3>
-
-    <p style="line-height:1.7;">
-        The solution is presented as building a house. Steps 1 and 2
-        build the Foundation, Steps 3 and 4 build the Walls, and
-        Step 5 completes the Windows. This gives learners a familiar
-        and visual way to follow the progression of the solve.
-    </p>
-
-</div>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        Three Visual Pattern Moves
-    </h3>
-
-    <p style="line-height:1.7;">
-        The method uses three visual pattern move families that guide
-        the cube through recognizable structural states. Each pattern
-        serves a clear structural purpose, helping learners understand
-        what is changing, why it changes, and how it contributes to
-        the next stage of the solve.
-    </p>
-
-</div>
-
-</section>
-
-<!-- DEVELOPMENT -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="font-size:1.8rem;
-            color:#122043;
-            margin-bottom:25px;">
-    How the Method Was Developed
-</h2>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-bottom:20px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        Observation and Intuition
-    </h3>
-
-    <p style="line-height:1.7;">
-        The method was first explored independently in 1980 by a
-        fourteen-year-old learner without books or tutorials. It
-        emerged through observation of how colors and pieces move
-        within the cube's structure. Over time, the approach was
-        documented, refined, and developed into its present teaching
-        form.
-    </p>
-
-</div>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        Developed and Refined Over Time
-    </h3>
-
-    <p style="line-height:1.7;">
-        Original documentation from 2005 was preserved, followed by a
-        beginner-focused refinement in 2009. The present teaching
-        material continues that ongoing development while maintaining
-        the original structural principles.
-    </p>
-
-</div>
-
-</section>
-
-<!-- LEARNING ADVANTAGES -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="font-size:1.8rem;
-            color:#122043;
-            margin-bottom:25px;">
-    Learning Advantages
-</h2>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-bottom:20px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        Practice Without Losing Progress
-    </h3>
-
-    <p style="line-height:1.7;">
-        The method keeps the established structure as a reference
-        while learners continue through the remaining steps.
-        Individual stages can be practiced independently without
-        restarting the entire solve, making progress easier to
-        maintain and revisit.
-    </p>
-
-</div>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;
-            margin-bottom:20px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        Left-Handed and Right-Handed Practice
-    </h3>
-
-    <p style="line-height:1.7;">
-        The movement families include corresponding left- and
-        right-handed forms. Learners can use the version that feels
-        most comfortable while following the same structural
-        progression.
-    </p>
-
-</div>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        Visual and Spatial Learning
-    </h3>
-
-    <p style="line-height:1.7;">
-        The method develops visual recognition, spatial reasoning,
-        and structural understanding. Learners work with patterns,
-        movement, and progressive construction through the book and,
-        for visual learners, the optional interactive 3D website
-        supplement.
-    </p>
-
-</div>
-
-</section>
-
-<!-- BEYOND 3x3 -->
-
-<section style="margin-bottom:50px;">
-
-<h2 style="font-size:1.8rem;
-            color:#122043;
-            margin-bottom:25px;">
-    Beyond the 3×3 Cube
-</h2>
-
-<div style="background:#f4f6fa;
-            padding:20px;
-            border-radius:8px;">
-
-    <h3 style="margin-top:0; color:#122043;">
-        A Unified Structural Progression
-    </h3>
-
-    <p style="line-height:1.7;">
-        The structural ideas extend across different cube sizes.
-        The corner frame concept used in the main teaching cube also
-        provides a way to approach the smaller 2×2 cube, helping
-        learners recognize related structural patterns and
-        relationships.
-    </p>
-
-</div>
-
-</section>
-
-<!-- WEBSITE SUPPLEMENT -->
-
-<section style="background:rgba(255,255,255,0.65);
-            border:1px solid #9bbfe4;
-            border-radius:8px;
-            padding:24px;">
-
-<h2 style="font-size:1.8rem;
-            color:#122043;
-            margin-top:0;
-            margin-bottom:18px;">
-    Optional 3D Learning Supplement
-</h2>
-
-<p style="line-height:1.7; margin-bottom:0;">
-    The book is designed to provide a complete learning experience on
-    its own. The website serves as an optional supplement for learners
-    who benefit from seeing movements in three dimensions. It features
-    solved examples based on randomly generated scrambles created
-    using the Twizzle tools, giving learners access to a wide variety
-    of unique cube states and solution demonstrations.
-</p>
-
-</section>
-
-<div style="text-align:center; margin-top:40px;">
-
-<a href="index.html#new-visitors"
-    style="display:inline-block;
-            padding:8px 16px;
-            font-size:14px;
-            font-weight:600;
-            color:#effaa7;
-            background:#6c95ed;
-            border-radius:6px;
-            text-decoration:none;">
-    ← Back to Home
-</a>
-
-</div>
-
-</div>
-
-<div id="book-release"
-style="max-width:720px;
-        margin-top:30px;
-        padding:60px 20px 40px 20px;
-        font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        background:linear-gradient(325deg,#c2ddf3,#f7f7f7);
-        border-radius:12px;
-        border:4px solid #5ea8eed3;
-        color:#222;">
-
-<div style="text-align:center;">
-<div style="font-size:18px;
-            font-weight:700;
-            letter-spacing:3px;
-            text-transform:uppercase;
-            color:#172c61;
-            margin-bottom:20px;">
-    The Complete Learning System Coming Soon
-</div>
-<h1 style="font-size:2.2rem;
-            line-height:1.15;
-            font-weight:700;
-            color:#122043;
-            margin-bottom:16px;">
-    The Visual Structural Method™
-</h1>
-<h2 style="font-size:1.4rem;
-            line-height:1.35;
-            font-weight:700;
-            color:#444;
-            margin-bottom:30px;">
-    A complete visual learning system designed to help beginners learn the cube through structure, understanding, and progressive building.
-</h2>
-</div>
-
-<p style="font-size:18px; line-height:1.55; font-weight:600;">
-This book presents the complete Visual Structural Method, a beginner-friendly approach that teaches cube solving through visible structures, recurring visual patterns, and guided progression rather than large collections of algorithms.
-</p>
-<p style="font-size:18px; line-height:1.55; font-weight:600;">
-Designed as a self-contained learning resource, the book teaches every part of the method through detailed explanations, step-by-step diagrams, visual pattern guides, and structured practice activities. Learners can progress at their own pace without relying on external videos or online instruction.
-</p>
-<br>
-<h2 style="font-size:1.8rem;
-            color:#122043;
-            margin-bottom:20px;">
-What Makes This Book Different?
-</h2>
-
-<div style="display:grid;
-            grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-            gap:18px;">
-
-<div style="background:#f4f6fa; padding:20px; border-radius:8px;">
-    <h3 style="color:#122043; font-size:18px; margin-top:0;">
-    Learn One Step at a Time
-    </h3>
-    <p style="margin:0; line-height:1.5;">
-    Each step introduces a specific structural objective, allowing learners to build confidence before progressing further.
-    </p>
-</div>
-
-<div style="background:#f4f6fa; padding:20px; border-radius:8px;">
-    <h3 style="color:#122043; font-size:18px; margin-top:0;">
-    Visual Learning
-    </h3>
-    <p style="margin:0; line-height:1.5;">
-    Large 3D diagrams, directional arrows, and visual pattern guides help learners understand how the cube develops.
-    </p>
-</div>
-
-<div style="background:#f4f6fa; padding:20px; border-radius:8px;">
-    <h3 style="color:#122043; font-size:18px; margin-top:0;">
-    Independent Step Practice
-    </h3>
-    <p style="margin:0; line-height:1.5;">
-    Learners can focus on mastering individual stages without repeatedly restarting the entire solve.
-    </p>
-</div>
-
-<div style="background:#f4f6fa; padding:20px; border-radius:8px;">
-    <h3 style="color:#122043; font-size:18px; margin-top:0;">
-    Refined Over Decades
-    </h3>
-    <p style="margin:0; line-height:1.5;">
-    First explored in 1980 and refined over many years into a structured educational method for modern learners.
-    </p>
-</div>
-
-</div>
-
-<br><br>
-
-<h2 style="font-size:1.8rem;
-            color:#122043;
-            margin-bottom:15px;">
-The Learning Journey
-</h2>
-
-<p style="font-size:18px; line-height:1.55; font-weight:600;">
-The method follows a clear structural progression:
-</p>
-
-<p style="text-align:center;
-        font-size:28px;
-        font-weight:700;
-        color:#122043;">
-Foundation → Walls → Windows
-</p>
-
-<p style="font-size:18px; line-height:1.55; font-weight:600;">
-As each stage is completed, the cube provides the structural cues needed for the next step. Learners always know what they are building, why they are building it, and what comes next.
-</p>
-
-<p style="text-align:center;
-        font-size:22px;
-        font-weight:700;
-        color:#122043;
-        margin:30px 0;">
-Learn → Practice → Recognize → Master
-</p>
-
-<br>
-
-<div style="padding:24px;
-            border-left:5px solid #122043;
-            background:#f4f6fa;
-            border-radius:8px;">
-
-<h2 style="margin-top:0;
-            color:#122043;
-            font-size:1.6rem;">
-    Experience the Method Before the Book Launch
-</h2>
-
-<p style="font-size:18px; line-height:1.6;">
-    Explore complete solving demonstrations based on real scrambles and follow the full learning progression using your own cube.
-</p>
-
-<p style="font-size:18px; line-height:1.6;">
-    These examples provide a preview of the teaching approach used throughout the book and illustrate how the cube develops from scramble to solution through a clear structural progression.
-</p>
-
-</div>
-
-<br><br>
-
-<div style="text-align:center;">
-
-<a href="coming-soon.html"
-    style="display:inline-block;
-            padding:14px 35px;
-            font-size:17px;
-            font-weight:600;
-            text-decoration:none;
-            border-radius:8px;
-            background:#122043;
-            color:#ffffff;">
-    Notify Me on Amazon
-</a>
-
-<p style="margin-top:20px;
-            font-size:15px;
-            font-style:italic;
-            color:#555;">
-    An Amazon QR code for quick mobile scanning will be added here when the book is released.
-</p>
-
-<div style="text-align:center; margin-top:25px;">
-                <!-- Update this href to the actual location of your interactive solving sessions. -->
-                <a href="experience-vsm_combined.html"
-                   style="display:inline-block; padding:12px 20px; font-size:1rem; font-weight:700;
-                          color:#fff; background:#24599a; border-radius:7px; text-decoration:none;">
-                    ▶ Experience VSM Solving in 3D
-                </a>
-</div>
-
-</div>
-
-<div style="text-align:center; margin-top:25px;">
-<a href="index.html#new-visitors"
-    style="display:inline-block;
-            padding:6px 14px;
-            font-size:14px;
-            font-weight:600;
-            color:#effaa7;
-            background:#6c95ed;
-            border-radius:6px;
-            text-decoration:none;">
-    ← Back to Home
-</a>
-</div>
-
-</div>
-
-<div class="front-cover" id="front-cover" style="max-width:720px; margin-top: 30px; padding: 90px 20px; border: 4px solid #5ea8eed3;">
-  <div class="front-cover-title">The 1980 Method Reborn</div>
-  <div class="front-cover-subtitle">The Visual <br/>Structural Method™</div>
-  <div class="front-cover-cube-wrapper">
-    <img src="cube.png" alt="Cube sequence" class="front-cover-cube-image">
-  </div>
-  <div class="front-cover-tagline" style="line-height:1.35;">
-    An Intuitive Structure Based 3D Architectural Approach for Solving the 2×2 and 3×3 Cubes
-  </div>
-  <div class="front-cover-author" style="margin-top: 80px;">
-    <b>By TeckeL<br/>Inventor of the Visual Structural Method,<br/> first discovered at age fourteen and refined over a lifetime<br/> of pure observation and improvement<br/></b>
-  </div>
-</div>
-
-<div class="back-cover" style="max-width:720px; margin-top: 10px; margin-bottom: 0px; padding: 60px 50px 40px 50px; border: 4px solid #5ea8eed3; border-radius: 12px; background-color: #fdfdfd; box-shadow: 0 4px 15px rgba(0,0,0,0.05); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
-  <div class="back-cover-tagline">
-    A House Building Approach That Turns The Cube Into A Clear Logical Structure
-  </div>
-
-  <p style="font-size: 18px; line-height: 1.1">
-    The Visual Structural Method™ teaches the cube the same way a house is constructed: <b>Foundation → Walls → Windows</b>. Step by step, visually, and with complete structural clarity, it transforms the 2×2 and 3×3 cubes into structures you can see, understand, and confidently solve.
-  </p>
-
-  <p style="font-size: 18px; line-height: 1.1">
-    Instead of long formulas, you learn through clear patterns, simple rules and three gentle visual pattern moves. You see how corners form the permanent frame, how edges pair predictably, and how the cube rebuilds itself through stable and clear structural states. Every turn has purpose, nothing is random, and progress is never lost. Because the method is structural and visual, learners can follow a simpler and more predictable progression through the solve, and makes the entire solution easier to understand.
-  </p>
-
-  <p style="font-size: 18px; line-height: 1.1">
-    Created for children, parents, teachers, and all ages, this method replaces frustration with confidence. Whether you are learning for the first time or returning after years away, you will discover a calm and visual structural approach that makes the cube welcoming, logical, and beautifully understandable.
-  </p>
-
-  <p style="font-size: 18px; line-height: 1.1"><b>You will learn to:</b> Understand the cube through clear visual patterns, build and protect the corner frame as the foundation, form Twin Edge Pairs with simple structural logic, reconstruct safely without losing progress, and solve the entire cube smoothly using only three visual pattern moves.</p>
-
-  <br><br>
-  <div class="back-cover-author-title">About the Author</div>
-
-  <p style="font-size: 18px; line-height: 1.1">
-    Teckel is an engineering leader and systems architect with deep experience in embedded systems, thermal imaging, and system level problem solving. He discovered the Visual Structural Method at age fourteen through pure observation and spatial intuition, without books or algorithms. His breakthrough came from one insight: the cube behaves like a house. Over the decades, he refined this discovery into a clear and accessible visual structural system that teaches the cube through architecture, visual logic, and intuitive understanding. Today, he shares this gentle, structural method with learners of all ages.
-  </p>
-  <br><br>
-
-  <div style="margin-bottom: 0px;"></div>
-  <div style="text-align:center;">
-    <a href="index.html#new-visitors"
-      style="display:inline-block; padding:6px 14px; font-size:14px;
-              font-weight:600; color:#effaa7; background:#6c95ed;
-              border-radius:6px; text-decoration:none;">
-      ← Back to Home
-    </a>
-</div>
-</div>
+</main>
 
 </body>
 </html>

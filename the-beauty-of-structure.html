@@ -1,208 +1,840 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Beauty of Structure</title>
-    <!-- Direct link to the stylesheet in the same directory -->
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>The Beauty of Structure | VSM</title>
+
+    <meta name="description"
+          content="Discover how the Visual Structural Method
+                   helps learners understand the Cube through
+                   recognizable structures, purposeful movements,
+                   and visual learning.">
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        :root {
+            color-scheme: light;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 18px 12px 45px;
+            background: #eef3f9;
+            color: #222;
+
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                'Segoe UI',
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto 24px;
+            padding: 38px 24px;
+
+            background: linear-gradient(
+                145deg,
+                #c2ddf3,
+                #f7f7f7
+            );
+
+            border: 4px solid #5ea8eed3;
+            border-radius: 12px;
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.2rem);
+            line-height: 1.18;
+            color: #122043;
+            text-align: center;
+            margin: 0 0 20px;
+        }
+
+        h2 {
+            font-size: clamp(1.45rem, 4vw, 1.85rem);
+            line-height: 1.3;
+            color: #005599;
+            margin: 0 0 18px;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            line-height: 1.35;
+            color: #122043;
+            margin: 0 0 12px;
+        }
+
+        p,
+        li {
+            font-size: 1.045rem;
+            line-height: 1.75;
+        }
+
+        p {
+            margin: 0 0 16px;
+        }
+
+        section {
+            margin-bottom: 42px;
+        }
+
+        .intro {
+            text-align: center;
+        }
+
+        .intro p {
+            font-size: 1.09rem;
+            font-weight: 600;
+        }
+
+        .lead {
+            font-weight: 600;
+        }
+
+        .card {
+            background: #f4f6fa;
+            border-left: 4px solid #5ea8ee;
+            border-radius: 8px;
+            padding: 21px;
+            margin: 17px 0;
+        }
+
+        .callout {
+            background: #f4f6fa;
+            border-left: 5px solid #005599;
+            border-radius: 8px;
+            padding: 21px;
+            margin: 23px 0;
+        }
+
+        .callout p:last-child,
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .highlight {
+            color: #122043;
+            font-weight: 700;
+        }
+
+        .grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(min(100%, 235px), 1fr)
+                );
+
+            gap: 15px;
+        }
+
+        .grid .card {
+            margin: 0;
+        }
+
+        .route {
+            font-weight: 700;
+            color: #005599;
+            text-align: center;
+            font-size: 1.13rem;
+            line-height: 1.8;
+        }
+
+        .steps {
+            padding-left: 24px;
+        }
+
+        .steps li {
+            margin: 10px 0;
+        }
+
+        a {
+            color: #075a9f;
+        }
+
+        a:hover {
+            text-decoration-thickness: 2px;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #122043;
+            outline-offset: 3px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 7px;
+            background: #416fc4;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .nav-back {
+            text-align: center;
+            margin: 36px 0 0;
+        }
+
+        .tagline {
+            font-size: 1.23rem;
+            font-weight: 700;
+            color: #122043;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 480px) {
+
+            body {
+                padding: 8px;
+            }
+
+            .page {
+                padding: 28px 16px;
+                border-width: 3px;
+            }
+
+            .card,
+            .callout {
+                padding: 16px;
+            }
+
+            p,
+            li {
+                font-size: 1rem;
+            }
+
+        }
+
+    </style>
+
 </head>
+
+
 <body>
-  <div id="beauty-of-structure"
-     style="max-width:720px;
-            margin:0;
-            padding:50px 20px;
-            font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-            background:linear-gradient(325deg,#c2ddf3,#f7f7f7);
-            border:4px solid #5ea8eed3;
-            border-radius:12px;
-            color:#222;">
 
+<main>
+
+<div class="page" id="beauty-of-structure">
+
+    <!-- ================================= -->
     <!-- HEADER -->
+    <!-- ================================= -->
 
-    <section style="text-align:center; margin-bottom:50px;">
+    <header class="intro">
 
-        <h1 style="font-size:2.2rem;
-                   line-height:1.15;
-                   font-weight:700;
-                   margin-bottom:20px;">
+        <h1>
             The Beauty of Structure
         </h1>
 
-        <p style="font-size:1.15rem;
-                  line-height:1.7;
-                  font-weight:600;
-                  color:#444;">
-            A learning experience built on clarity, confidence, and
-            understanding.
+        <p>
+            Discover how a clear structure
+            can make a complex puzzle
+            easier to understand and explore.
         </p>
-    
-     <div id="new-visitors" style="background:#f4f6fa;
-                border-left:5px solid #122043;
-                padding:20px;
-                border-radius:8px;
-                margin:35px 0;">
-        <p style="margin-top:0; color:#122043;">
-           The Visual Structural Method™ follows a Structure-First approach. Rather than focusing on individual pieces, learners build a visible structure that grows progressively through Foundation → Walls → Windows. As the structure develops, the cube becomes easier to read, understand, and follow.
-        </p>
-    </div>
 
-    </section>
+    </header>
 
-    <!-- SECTION 1 -->
 
-    <section style="margin-bottom:45px;">
+    <!-- ================================= -->
+    <!-- WHY STRUCTURE MATTERS -->
+    <!-- ================================= -->
 
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-bottom:18px;">
+    <section>
+
+        <h2>
             Why Structure Matters
         </h2>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            The beauty of a structural approach lies in its simplicity,
-            clarity, and predictability. Once you understand how the cube is
-            built, solving becomes natural. Each completed structure provides a visual reference, making it easier to recognize what has been built and what remains to be completed.
+        <p>
+            When you first look at
+            a scrambled Cube, it may
+            seem difficult to know
+            where to begin.
         </p>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            Like building a house, you begin with a strong foundation,
-            protect what has already been built, and complete the remaining
-            structure step by step. Throughout the solve, the cube remains
-            organized and visually understandable.
+        <p>
+            The pieces appear mixed,
+            the colors are scattered,
+            and it may not be clear
+            what needs to be done.
         </p>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            There is no fear of losing progress. The structure stays visible,
-            giving learners confidence to continue even when unexpected
-            patterns appear.
+        <p>
+            The Visual Structural Method™
+            approaches this problem
+            by building the Cube
+            one structure at a time.
+        </p>
+
+        <p>
+            Instead of trying to
+            solve everything at once,
+            learners concentrate
+            on completing a
+            specific part of the Cube.
+        </p>
+
+        <p>
+            Once that structure
+            is completed, it becomes
+            a visual reference
+            for the next task.
+        </p>
+
+        <p>
+            Learners can look
+            at what has been built,
+            recognize what is still
+            missing, and understand
+            what needs attention.
+        </p>
+
+        <div class="callout center">
+
+            <p class="highlight"
+               style="font-size:1.15rem;">
+
+                Each completed structure
+                becomes a guide
+                for what comes next.
+
+            </p>
+
+        </div>
+
+        <p>
+            As the solving process
+            continues, smaller
+            structures are gradually
+            connected into a
+            complete Cube.
+        </p>
+
+        <p>
+            This gives learners
+            a clear way to follow
+            their progress and
+            understand how each
+            stage contributes
+            to the final solution.
         </p>
 
     </section>
 
-    <!-- SECTION 2 -->
 
-    <section style="margin-bottom:45px;">
+    <!-- ================================= -->
+    <!-- PROTECTING STRUCTURES -->
+    <!-- ================================= -->
 
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-bottom:18px;">
-            The Benefits of a Structural Approach
+    <section>
+
+        <h2>
+            Protection Makes Progress Meaningful
         </h2>
 
-        <div style="background:#f4f6fa;
-                    padding:24px;
-                    border-radius:8px;">
+        <p>
+            Building a structure
+            is only part of
+            the solving process.
+        </p>
 
-            <ul style="margin:0;
-                       padding-left:22px;
-                       line-height:1.9;
-                       font-weight:600;">
+        <p>
+            Learners must also
+            understand how to
+            protect the parts
+            that have already
+            been completed.
+        </p>
 
-                <li>Patterns repeat.</li>
+        <p>
+            Imagine building
+            something piece by piece.
+            You would not want
+            to remove the completed
+            sections every time
+            you added something new.
+        </p>
 
-                <li>The structure stays protected.</li>
+        <p>
+            VSM uses a similar
+            idea when solving
+            the Cube.
+        </p>
 
-                <li>Each move creates a meaningful change.</li>
+        <p>
+            The <strong>Visual Rules</strong>
+            help learners focus
+            on the relevant layers
+            while protecting
+            completed structures.
+        </p>
 
-                <li>Learners can see what comes next.</li>
+        <p>
+            The <strong>Visual Pattern Moves</strong>
+            help make corrections
+            when pieces are not
+            yet in their
+            intended positions.
+        </p>
 
-                <li>Visual patterns guide the next step.</li>
+        <p>
+            During these movements,
+            part of a completed
+            structure may be
+            temporarily moved away.
+        </p>
+
+        <p>
+            The necessary correction
+            is made, and the
+            displaced structure
+            is returned to
+            its original position.
+        </p>
+
+        <div class="callout center">
+
+            <p class="route">
+
+                Move Away →
+                Make Correction →
+                Return
+
+            </p>
+
+        </div>
+
+        <p>
+            This allows learners
+            to understand how
+            a movement can correct
+            unsolved pieces while
+            restoring completed work.
+        </p>
+
+        <p>
+            The intention is
+            to make progress
+            without unnecessarily
+            disturbing structures
+            that are already complete.
+        </p>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- MEANINGFUL PROGRESS -->
+    <!-- ================================= -->
+
+    <section>
+
+        <h2>
+            Seeing Progress Through Structure
+        </h2>
+
+        <p>
+            One of the satisfying
+            parts of structural learning
+            is being able to see
+            how the Cube develops.
+        </p>
+
+        <p>
+            Each completed section
+            represents progress
+            toward the final solution.
+        </p>
+
+        <p>
+            Learners can observe
+            the changes and begin
+            to recognize familiar
+            patterns as they
+            continue solving.
+        </p>
+
+        <div class="card">
+
+            <h3>
+                What Learners Can Observe
+            </h3>
+
+            <ul class="steps">
 
                 <li>
-                    Unexpected outcomes can become new paths forward,
-                    provided the central pillar remains intact and the
-                    structure is protected.
+                    <strong>Recurring Patterns:</strong>
+                    Similar structural
+                    relationships appear
+                    during different
+                    solving situations.
+                </li>
+
+                <li>
+                    <strong>Purposeful Movements:</strong>
+                    Each movement has
+                    a reason, such as
+                    building, correcting,
+                    or protecting
+                    a structure.
+                </li>
+
+                <li>
+                    <strong>Visible Progress:</strong>
+                    Completed structures
+                    provide clear
+                    signs of progress.
+                </li>
+
+                <li>
+                    <strong>Meaningful Corrections:</strong>
+                    Learners can observe
+                    what changes during
+                    a movement and
+                    understand why
+                    the correction
+                    is needed.
+                </li>
+
+                <li>
+                    <strong>Learning From Mistakes:</strong>
+                    Unexpected results
+                    provide opportunities
+                    to examine the Cube
+                    and understand
+                    what happened.
                 </li>
 
             </ul>
 
         </div>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;
-                  margin-top:22px;">
-            Every stage builds upon the previous one. There is no need to
-            start over. Progress remains visible, making learning both
-            encouraging and rewarding.
+        <p>
+            Of course, mistakes
+            can still happen.
+        </p>
+
+        <p>
+            A wrong turn may
+            disturb part of
+            a completed structure,
+            and some mistakes
+            may require additional
+            rebuilding.
+        </p>
+
+        <p>
+            However, learning to
+            observe the structure
+            helps learners examine
+            what has changed
+            before deciding
+            how to continue.
+        </p>
+
+        <p>
+            The goal is not
+            to prevent every mistake.
+            It is to develop
+            a better understanding
+            of how the Cube works.
         </p>
 
     </section>
 
-    <!-- SECTION 3 -->
 
-    <section style="margin-bottom:45px;">
+    <!-- ================================= -->
+    <!-- UNDERSTANDING AND MEMORY -->
+    <!-- ================================= -->
 
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-bottom:18px;">
-            Understanding Instead of Memorization
+    <section>
+
+        <h2>
+            Understanding That Can Be Revisited
         </h2>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            Because the method is built on visual and structural
-            understanding, it becomes a lasting skill. Instead of
-            remembering isolated procedures, learners recognize patterns,
-            protect structures, and understand how to continue.
+        <p>
+            Remembering a movement
+            can be easier when
+            you understand
+            what it is doing.
         </p>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            This method is not about speed. It is about understanding,
-            confidence, and enjoying the process of discovery.
+        <p>
+            In VSM, learners
+            are encouraged to
+            remember visual
+            relationships and
+            movement routes,
+            rather than relying
+            only on individual
+            turn sequences.
+        </p>
+
+        <p>
+            For example, a learner
+            may remember that
+            part of a completed
+            structure moves away,
+            a correction takes place,
+            and the structure returns.
+        </p>
+
+        <p>
+            This gives the
+            movement a purpose
+            that can be recognized
+            through observation.
+        </p>
+
+        <p>
+            With repeated practice,
+            these relationships
+            may become more
+            familiar and easier
+            to recall.
+        </p>
+
+        <div class="card">
+
+            <h3>
+                Returning After Time Away
+            </h3>
+
+            <p>
+                Sometimes learners
+                may stop practicing
+                for weeks, months,
+                or longer.
+            </p>
+
+            <p>
+                When they return,
+                the familiar structures
+                and travel routes
+                may help them
+                remember how
+                the method works.
+            </p>
+
+            <p>
+                They can also
+                use the book's
+                diagrams and
+                independent practice
+                activities to
+                rebuild familiarity
+                with individual steps.
+            </p>
+
+        </div>
+
+        <p>
+            Long-term retention
+            is one of VSM's
+            teaching goals.
+        </p>
+
+        <p>
+            This does not mean
+            every learner will
+            remember every movement
+            without practice.
+        </p>
+
+        <p>
+            The intention is
+            to help learners
+            develop an understanding
+            they can return to
+            and strengthen
+            whenever needed.
         </p>
 
     </section>
 
-    <!-- CLOSING MESSAGE -->
 
-    <section style="text-align:center;
-                    background:#f4f6fa;
-                    padding:25px;
-                    border-radius:8px;">
+    <!-- ================================= -->
+    <!-- ENJOYING DISCOVERY -->
+    <!-- ================================= -->
 
-        <p style="font-size:1.5rem;
-                  font-weight:700;
-                  color:#122043;
-                  margin-bottom:18px;">
-            Foundation → Walls → Windows
+    <section>
+
+        <h2>
+            Enjoying the Process of Discovery
+        </h2>
+
+        <p>
+            Solving the Cube
+            does not have to
+            be about speed.
         </p>
 
-        <p style="font-size:1.15rem;
-                  font-weight:600;
-                  color:#444;
-                  margin:0;">
-            A clear structure. A clear path. A clear understanding.
+        <p>
+            For some learners,
+            the most rewarding
+            experience is discovering
+            how the pieces move
+            and how the structures
+            fit together.
+        </p>
+
+        <p>
+            A movement that once
+            seemed confusing
+            may begin to make
+            sense after careful
+            observation and practice.
+        </p>
+
+        <p>
+            A pattern that was
+            difficult to recognize
+            may gradually
+            become familiar.
+        </p>
+
+        <p>
+            When learners complete
+            a structure independently,
+            they can see the
+            result of their
+            own understanding.
+        </p>
+
+        <p>
+            These small discoveries
+            can make the learning
+            experience enjoyable
+            and encourage learners
+            to continue.
+        </p>
+
+        <div class="callout center">
+
+            <p class="tagline">
+
+                Build what is missing.
+                <br>
+                Protect what is complete.
+
+            </p>
+
+            <p class="highlight">
+
+                A clear structure.
+                <br>
+                A clear purpose.
+                <br>
+                A rewarding discovery.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- FINAL THOUGHT -->
+    <!-- ================================= -->
+
+    <section>
+
+        <h2>
+            The Beauty Is in Understanding
+        </h2>
+
+        <p>
+            The beauty of VSM
+            is not simply that
+            the Cube can be solved
+            through five steps.
+        </p>
+
+        <p>
+            It is the opportunity
+            to understand how
+            those steps work together.
+        </p>
+
+        <p>
+            Learners begin with
+            separate pieces
+            and gradually build
+            a complete structure.
+        </p>
+
+        <p>
+            Along the way,
+            they observe how
+            movements affect
+            the Cube, how
+            completed structures
+            are protected,
+            and how each new
+            section contributes
+            to the solution.
+        </p>
+
+        <p>
+            The completed Cube
+            is the final result.
+        </p>
+
+        <p class="highlight">
+            Understanding how it
+            was built is the
+            learning experience.
         </p>
 
     </section>
 
-    <div style="text-align:center; margin-top:40px;">
 
-        <a href="index.html#new-visitors"
-           style="display:inline-block;
-                  padding:8px 16px;
-                  font-size:14px;
-                  font-weight:600;
-                  color:#effaa7;
-                  background:#6c95ed;
-                  border-radius:6px;
-                  text-decoration:none;">
+    <!-- ================================= -->
+    <!-- BACK TO HOME -->
+    <!-- ================================= -->
+
+    <div class="nav-back">
+
+        <a class="button"
+           href="index.html#new-visitors">
+
             ← Back to Home
+
         </a>
 
     </div>
 
-  </div>
+</div>
+
+</main>
+
 </body>
 </html>

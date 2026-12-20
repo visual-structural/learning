@@ -1,146 +1,427 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Guide for Visual Structural Method</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Using AI to Explore the Visual Structural Method</title>
+
+    <meta name="description"
+          content="Learn how to use AI as a learning companion
+                   when exploring the Visual Structural Method,
+                   its structural rules, visual patterns,
+                   and five-step solving process.">
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 18px 12px 45px;
+            background: #eef3f9;
+            color: #222;
+            font-family: -apple-system, BlinkMacSystemFont,
+                         'Segoe UI', Roboto, Helvetica, Arial,
+                         sans-serif;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px;
+            background: linear-gradient(145deg, #c2ddf3, #f7f7f7);
+            border: 4px solid #5ea8eed3;
+            border-radius: 12px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            line-height: 1.2;
+            color: #122043;
+            text-align: center;
+            margin: 0 0 20px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            line-height: 1.3;
+            color: #122043;
+            margin: 0 0 20px;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            line-height: 1.4;
+            color: #122043;
+            margin: 0 0 14px;
+        }
+
+        p {
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin: 0 0 18px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        .intro {
+            text-align: center;
+        }
+
+        .intro p {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #444;
+        }
+
+        .card {
+            background: #f4f6fa;
+            border-left: 4px solid #5ea8ee;
+            padding: 22px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .callout {
+            background: #f4f6fa;
+            border-left: 5px solid #122043;
+            padding: 24px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        .card p:last-child,
+        .callout p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul,
+        ol {
+            font-size: 1.05rem;
+            line-height: 1.9;
+            padding-left: 24px;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            font-weight: 700;
+            color: #122043;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .nav-back {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #ffffff;
+            background: #416fc4;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+
+        a {
+            overflow-wrap: anywhere;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #122043;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 480px) {
+
+            body {
+                padding: 8px;
+            }
+
+            .page {
+                padding: 28px 16px;
+                border-width: 3px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .card,
+            .callout {
+                padding: 18px;
+            }
+
+        }
+    </style>
+
 </head>
+
 <body>
-  <div id="consult-ai"
-     style="max-width:720px;
-            margin:0;
-            padding:50px 20px;
-            font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-            background:linear-gradient(145deg,#c2ddf3,#f7f7f7);
-            border:4px solid #5ea8eed3;
-            border-radius:12px;
-            color:#222;">
 
+<div id="consult-ai" class="page">
+
+    <!-- ================================= -->
     <!-- HEADER -->
+    <!-- ================================= -->
 
-    <section style="text-align:center; margin-bottom:50px;">
+    <header class="intro">
 
-        <h1 style="font-size:2.2rem;
-                   line-height:1.15;
-                   font-weight:700;
-                   color:#122043;
-                   margin-bottom:18px;">
+        <h1>
             Using AI to Explore the Visual Structural Method
         </h1>
 
-        <p style="font-size:1.1rem;
-                  line-height:1.7;
-                  font-weight:600;
-                  color:#444;">
-            AI can be a helpful learning companion when exploring the Visual
-            Structural Method.
+        <p>
+            AI can be a helpful learning companion
+            when exploring the Visual Structural Method,
+            its visual patterns, and its structural
+            solving approach.
         </p>
 
-    </section>
+    </header>
 
-    <!-- AI COMPANION -->
 
-    <section style="margin-bottom:45px;">
+    <!-- ================================= -->
+    <!-- UNDERSTANDING AI -->
+    <!-- ================================= -->
 
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-bottom:18px;">
+    <section>
+
+        <h2>
             AI Works Best with Complete Context
         </h2>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            AI systems understand the Visual Structural Method most accurately
-            when they receive complete information about the structural
-            progression, Visual Pattern Moves, and overall teaching approach.
+        <p>
+            The Visual Structural Method™ is an
+            independently developed cube-solving
+            and teaching system.
+
+            Because AI systems may not already
+            be familiar with VSM, providing
+            accurate information about the method
+            can help them produce more relevant
+            explanations.
         </p>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            The Visual Structural Method is a structure-based learning system
-            built around:
+        <p>
+            The learning system includes several
+            connected elements:
         </p>
 
-        <div style="background:#f4f6fa;
-                    padding:24px;
-                    border-radius:8px;">
+        <div class="card">
 
-            <ul style="margin:0;
-                       padding-left:22px;
-                       line-height:1.9;
-                       font-size:1.05rem;">
-
-                <li>Foundation → Walls → Windows progression</li>
-
-                <li>Five structural solving steps</li>
-
-                <li>Three Visual Pattern Move families</li>
-
-                <li>Structure protection rules</li>
-
-                <li>Independent step practice</li>
-
-                <li>Visual and spatial learning</li>
-
-            </ul>
-
-        </div>
-
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;
-                  margin-top:20px;">
-            When asking AI about the method, focus on how the structure
-            develops, how Visual Pattern Moves are used, and how learners
-            progress through each stage.
-        </p>
-
-    </section>
-
-    <!-- BEST RESULTS -->
-
-    <section style="margin-bottom:45px;">
-
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-bottom:18px;">
-            For the Best Results
-        </h2>
-
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            Provide AI with:
-        </p>
-
-        <div style="background:#f4f6fa;
-                    padding:24px;
-                    border-radius:8px;">
-
-            <ul style="margin:0;
-                       padding-left:22px;
-                       line-height:1.9;
-                       font-size:1.05rem;">
+            <ul>
 
                 <li>
-                    This website:
-                    <a href="https://www.structural-cube-learning.com"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        www.structural-cube-learning.com
-                    </a>
+                    Five progressive structural
+                    solving steps.
                 </li>
 
-                <li>The Foundation → Walls → Windows construction process</li>            
-                <li>The complete Step 1–Step 5 structural sequence diagrams</li>
-                <li>The three Visual Pattern Move families and how they work</li>    
-                <li> The Structure-First solving methodology used by VSM</li>
-                <li> Key teaching concepts from the book and website</li>
-                <li>The Visual Structural Method™ (VSM) and how it differs from traditional cube-learning approaches</li>
-                <li>Important: VSM is a Structure-First learning system. The cube is built through Foundation → Walls → Windows, and learners are encouraged to understand how pieces travel through the structure rather than depend primarily on memorized cases.</li>
+                <li>
+                    Three core Visual Pattern
+                    Moves and their travel routes.
+                </li>
+
+                <li>
+                    Structural rules that guide
+                    movements and protect
+                    completed structures.
+                </li>
+
+                <li>
+                    Independent practice for
+                    individual solving stages.
+                </li>
+
+                <li>
+                    Visual and spatial learning
+                    through guided observation.
+                </li>
+
+                <li>
+                    Simple Window Movements
+                    and the 3-Turn Exchange
+                    used to complete Step 5.
+                </li>
+
+            </ul>
+
+        </div>
+
+        <p>
+            When exploring VSM with AI, it is
+            helpful to explain how these elements
+            work together rather than examining
+            individual movements without
+            their structural context.
+        </p>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- HOW TO USE AI -->
+    <!-- ================================= -->
+
+    <section>
+
+        <h2>
+            How to Explore VSM with AI
+        </h2>
+
+        <p>
+            AI can help learners discuss
+            unfamiliar concepts, review
+            explanations, and explore
+            the reasoning behind movements.
+        </p>
+
+        <div class="card">
+
+            <h3>
+                1. Provide the Learning Materials
+            </h3>
+
+            <p>
+                Begin by sharing relevant
+                explanations from the VSM
+                website or book.
+            </p>
+
+            <p>
+                Official VSM website:
+            </p>
+
+            <p>
+                <a href="https://structural-cube-learning.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    structural-cube-learning.com
+
+                </a>
+            </p>
+
+            <p>
+                If your AI system supports
+                website access, provide the
+                relevant page link.
+
+                Otherwise, copy and paste
+                the explanation you want
+                to discuss.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                2. Explain the Structural Context
+            </h3>
+
+            <p>
+                Help AI understand which part
+                of the solving process you
+                are studying.
+            </p>
+
+            <ul>
+
+                <li>
+                    Identify the current
+                    solving step.
+                </li>
+
+                <li>
+                    Describe the completed
+                    structures that must
+                    remain protected.
+                </li>
+
+                <li>
+                    Identify the structural
+                    rule or Visual Pattern
+                    Move being used.
+                </li>
+
+                <li>
+                    Explain the intended
+                    correction or result.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>
+                3. Ask Questions About Understanding
+            </h3>
+
+            <p>
+                Rather than asking AI only
+                which moves to perform,
+                consider questions such as:
+            </p>
+
+            <ul>
+
+                <li>
+                    Why is this structure
+                    important?
+                </li>
+
+                <li>
+                    Which completed pieces
+                    must remain protected?
+                </li>
+
+                <li>
+                    How do the pieces travel
+                    during this movement?
+                </li>
+
+                <li>
+                    What correction does
+                    this Visual Pattern
+                    Move accomplish?
+                </li>
+
+                <li>
+                    How does this step
+                    prepare the cube
+                    for the next stage?
+                </li>
 
             </ul>
 
@@ -148,85 +429,203 @@
 
     </section>
 
-    <!-- IF AI CANNOT ACCESS -->
 
-    <section style="margin-bottom:45px;">
+    <!-- ================================= -->
+    <!-- ACCURACY AND LIMITATIONS -->
+    <!-- ================================= -->
 
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-bottom:18px;">
+    <section>
+
+        <h2>
+            Check AI Explanations Carefully
+        </h2>
+
+        <p>
+            AI-generated explanations are
+            not always accurate.
+
+            An AI system may misunderstand
+            VSM terminology, confuse structural
+            stages, or suggest movements
+            that do not follow the method's
+            intended teaching sequence.
+        </p>
+
+        <p>
+            This is particularly important
+            when discussing specific cube
+            movements.
+
+            A suggested movement may sound
+            reasonable without producing
+            the intended structural result.
+        </p>
+
+        <div class="callout">
+
+            <h3>
+                Use the Original Materials as Your Reference
+            </h3>
+
+            <p>
+                The VSM book and its diagrams
+                provide the intended teaching
+                sequence.
+
+                The interactive 3D demonstrations
+                offer additional opportunities
+                to observe how movements affect
+                the cube.
+            </p>
+
+            <p>
+                If an AI explanation conflicts
+                with the original instructions,
+                return to the book or verified
+                demonstrations before applying
+                the suggested movements.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- WHEN WEBSITE ACCESS IS UNAVAILABLE -->
+    <!-- ================================= -->
+
+    <section>
+
+        <h2>
             When AI Cannot Access the Website
         </h2>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            Some AI systems may not have access to external websites. When
-            that happens, simply copy and paste the relevant sections into
-            the conversation.
+        <p>
+            Some AI systems may not be able
+            to retrieve information directly
+            from external websites.
         </p>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            Providing the complete structural sequence gives the AI enough
-            context to explain the method more accurately and consistently.
+        <p>
+            When this happens, copy and paste
+            the relevant text from the website
+            or provide the appropriate
+            instructional diagrams.
+        </p>
+
+        <p>
+            Explain which step you are studying
+            and what you want to understand.
+
+            Providing clear context can help
+            AI respond more accurately, although
+            its answers should still be checked
+            against the original materials.
         </p>
 
     </section>
 
-    <!-- BOOK NOTE -->
 
-    <section style="background:#f4f6fa;
-                    border-left:5px solid #122043;
-                    border-radius:8px;
-                    padding:24px;">
+    <!-- ================================= -->
+    <!-- AI AND THE BOOK -->
+    <!-- ================================= -->
 
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-top:0;
-                   margin-bottom:18px;">
-            A Note About This Book
+    <section>
+
+        <h2>
+            AI as a Supplement, Not a Requirement
         </h2>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;">
-            The Visual Structural Method emphasizes structural recognition,
-            visual understanding, independent practice, and steady
-            progression. Learners always know what comes next because each
-            completed stage creates the foundation for the next.
+        <p>
+            The Visual Structural Method book
+            is designed to teach the complete
+            solving process independently.
         </p>
 
-        <p style="font-size:1.05rem;
-                  line-height:1.75;
-                  font-weight:600;
-                  margin-bottom:0;">
-            Interestingly, early feedback from an AI system helped highlight
-            the educational value of this method and encouraged the
-            development of the book you are reading today.
+        <p>
+            Learners do not need AI or the
+            website to follow the book's
+            instructions.
+
+            These resources are optional
+            tools for those who want
+            additional explanations or
+            opportunities to explore
+            the method.
+        </p>
+
+        <div class="card">
+
+            <h3>
+                How AI Contributed to the Book
+            </h3>
+
+            <p>
+                During the development of
+                the teaching materials,
+                early feedback from an AI
+                system encouraged me to examine
+                the educational value of
+                the Visual Structural Method
+                more closely.
+            </p>
+
+            <p>
+                That experience helped motivate
+                the development of a complete
+                teaching book, with greater
+                attention to explaining the
+                visual patterns, structural
+                rules, and movement principles
+                that had guided my solving
+                approach for many years.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- CLOSING MESSAGE -->
+    <!-- ================================= -->
+
+    <section class="callout center">
+
+        <p class="highlight"
+           style="font-size:1.2rem;">
+
+            Let AI Support Your Curiosity.
+        </p>
+
+        <p style="font-size:1.05rem;">
+
+            Observe the cube, explore
+            the explanations, and develop
+            your own understanding
+            through practice.
         </p>
 
     </section>
 
-    <!-- BACK BUTTON -->
 
-    <div style="text-align:center; margin-top:40px;">
+    <!-- ================================= -->
+    <!-- BACK TO HOME -->
+    <!-- ================================= -->
 
-        <a href="index.html#history"
-           style="display:inline-block;
-                  padding:8px 16px;
-                  font-size:14px;
-                  font-weight:600;
-                  color:#effaa7;
-                  background:#6c95ed;
-                  border-radius:6px;
-                  text-decoration:none;">
+    <div class="nav-back">
+
+        <a href="index.html#new-visitors"
+           class="button">
+
             ← Back to Home
+
         </a>
 
     </div>
 
-  </div>
+</div>
+
 </body>
 </html>

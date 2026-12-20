@@ -1,279 +1,647 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  
-  <!-- TWISTY PLAYER -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script type="module" src="https://cdn.cubing.net/js/cubing/twisty"></script>
-  <title>The Visual Structural Method</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- GOOGLE FONT -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Training Cube | Visual Structural Method</title>
+
+    <meta name="description"
+          content="Practice Visual Pattern Moves and explore complete 3x3 Cube solving demonstrations using the Visual Structural Method.">
+
+    <!-- TWISTY PLAYER -->
+
+    <script type="module"
+            src="https://cdn.cubing.net/js/cubing/twisty">
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 18px 12px 45px;
+            background: #eef3f9;
+            color: #222;
+
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                'Segoe UI',
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+        }
+
+        .training-cube {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 35px 24px;
+
+            background: linear-gradient(
+                325deg,
+                #c2ddf3,
+                #f7f7f7
+            );
+
+            border: 4px solid #5ea8eed3;
+            border-radius: 12px;
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.2rem);
+            line-height: 1.2;
+            color: #122043;
+            text-align: center;
+            margin: 0 0 15px;
+        }
+
+        h2 {
+            font-size: clamp(1.4rem, 4vw, 1.6rem);
+            line-height: 1.3;
+            color: #122043;
+            margin: 0 0 15px;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            color: #122043;
+            margin: 0 0 12px;
+        }
+
+        p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin: 0 0 15px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .intro p {
+            font-weight: 600;
+            color: #444;
+        }
+
+        .training-section {
+            margin-bottom: 20px;
+        }
+
+        /* VISUAL PATTERN MOVES */
+
+        .training-mode {
+            margin-bottom: 15px;
+        }
+
+        /* SHARED 3D CUBE */
+
+        #demo-session {
+            padding: 12px;
+            background: #f5f7fa;
+            border-radius: 12px;
+            margin: 15px 0 0;
+        }
+
+        .cube-section {
+            width: 100%;
+            max-width: 405px;
+            margin: 0 auto;
+        }
+
+        #cube {
+            display: block;
+            width: 100%;
+            max-width: 405px;
+            height: 270px;
+            margin: 0 auto;
+            background: #4d4949cf;
+        }
+
+        /* COMPACT SPEED CONTROL */
+
+        #speedControl {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+
+            max-width: 320px;
+            margin: 10px auto 25px;
+            padding: 7px 10px;
+
+            background: #f5f7fa;
+            border-radius: 8px;
+        }
+
+        #speedControl label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #122043;
+            white-space: nowrap;
+        }
+
+        #speedRange {
+            width: 150px;
+            max-width: 100%;
+            margin: 0;
+            accent-color: #24599a;
+        }
+
+        /* DEMO SESSION */
+
+        .demo-modes {
+            margin: 15px 0 25px;
+        }
+
+        .section-divider {
+            height: 3px;
+            border: none;
+            background: #5ea8ee;
+            margin: 25px 0;
+        }
+
+        /* INFORMATION CARDS */
+
+        .card {
+            background: #f4f6fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .callout {
+            background: #f4f6fa;
+            border-left: 5px solid #122043;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .callout p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            color: #122043;
+            font-weight: 700;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .nav-back {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 10px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #fff;
+            background: #416fc4;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+
+        .back-button:focus-visible {
+            outline: 3px solid #122043;
+            outline-offset: 3px;
+        }
+
+        /* MOBILE LAYOUT */
+
+        @media (max-width: 480px) {
+
+            body {
+                padding: 8px;
+            }
+
+            .training-cube {
+                padding: 25px 14px;
+                border-width: 3px;
+            }
+
+            #demo-session {
+                padding: 8px;
+            }
+
+            #cube {
+                height: 250px;
+            }
+
+            #speedControl {
+                max-width: 280px;
+                gap: 8px;
+            }
+
+            #speedRange {
+                width: 120px;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+
+        }
+
+    </style>
+
 </head>
+
+
 <body>
-<div class="training-cube"
-     id="training"
-     style="max-width:720px;
-            margin:0;
-            padding:50px 20px;
-            font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-            background:linear-gradient(325deg,#c2ddf3,#f7f7f7);
-            border:4px solid #5ea8eed3;
-            border-radius:12px;">
 
+<main>
+
+<div class="training-cube" id="training">
+
+    <!-- ================================= -->
     <!-- HEADER -->
+    <!-- ================================= -->
 
-    <section style="text-align:center; margin-bottom:40px;">
+    <header class="intro">
 
-        <h1 style="font-size:2.2rem;
-                   color:#122043;
-                   margin-bottom:12px;">
+        <h1>
             Training Cube
         </h1>
-    </section>
-    <!-- INTRODUCTION -->
 
-    <section style="text-align:center; margin-bottom:20px;">
-        <h1 style="font-size: 1.8rem;
-                   color:#122043;
-                   margin-bottom:12px;">
-            Visual Training Session
-        </h1>
+        <p>
+            Explore Visual Pattern Moves and
+            complete 3x3 Cube solving demonstrations.
+        </p>
 
-        <h2 style="font-size:1.5rem;
-                   color:#122043;
-                   margin-bottom:18px;">
-            Movement Practice
-        </h2>
-    </section>
+    </header>
 
-      <p style="line-height:1.75;
-                font-size:1.05rem;
-                color:#3a6f3a;
-                font-weight:600;">
-          When practicing the 1L, 2L, 1R, 2R, 3TL, and 3TR movements,
-          always start with the green face at the front. You may rotate
-          the cube at any time to observe how the left and right sides move
-          during each action and to better understand the visual travel path.
-      </p>
 
-      <p style="line-height:1.75;
-                font-size:1.05rem;
-                font-weight:600;">
-          To begin, press the <strong>Training</strong> button and set the
-          cube speed to a level that feels comfortable. Then select any
-          movement button to see the action demonstrated.
-      </p>
+    <!-- ================================= -->
+    <!-- VISUAL PATTERN MOVES -->
+    <!-- ================================= -->
 
-      <p style="line-height:1.75;
-                font-size:1.05rem;
-                font-weight:600;">
-          Focus on how the structure moves, travels, and returns. The goal
-          is not simply to watch the turns, but to recognize the visual
-          pattern and understand how the movement affects the cube's
-          structure.
-      </p>
+    <section class="training-section"
+             id="visual-pattern-training">
 
-    <!-- MOVEMENT BUTTONS -->
-
-    <section style="margin-bottom:25px;">
-
-        <h2 style="font-size:1.8rem;
-                   color:#122043;
-                   margin-bottom:20px;">
+        <h2>
             Visual Pattern Moves
         </h2>
 
+        <p>
+            Select <strong>Training</strong>,
+            then choose a movement to watch
+            its travel route.
+            Always begin with the
+            <strong>green face at the front</strong>.
+        </p>
+
+        <!-- TRAINING MODE -->
+
+        <div class="mode-buttons training-mode">
+
+            <button id="btnS0"
+                    type="button"
+                    class="active"
+                    onclick="setMode('S0'); setActiveModeButton(this)">
+                Training
+            </button>
+
+        </div>
+
+
+        <!-- MOVEMENT BUTTONS -->
+
         <div id="controls">
 
-            <button onclick="setAlgReset('1L'); setActiveButton(this)" id="btn-1L">1L</button>
-            <button onclick="setAlgReset('2L'); setActiveButton(this)" id="btn-2L">2L</button>
-            <button onclick="setAlgReset('3TL'); setActiveButton(this)" id="btn-3TL">3TL</button>
+            <!-- LEFT MOVEMENTS -->
 
-            <button onclick="setAlgReset('1R'); setActiveButton(this)" id="btn-1R">1R</button>
-            <button onclick="setAlgReset('2R'); setActiveButton(this)" id="btn-2R">2R</button>
-            <button onclick="setAlgReset('3TR'); setActiveButton(this)" id="btn-3TR">3TR</button>
+            <button id="btn-1L"
+                    type="button"
+                    onclick="setAlgReset('1L'); setActiveButton(this)">
+                1L
+            </button>
+
+            <button id="btn-2L"
+                    type="button"
+                    onclick="setAlgReset('2L'); setActiveButton(this)">
+                2L
+            </button>
+
+            <button id="btn-3TL"
+                    type="button"
+                    onclick="setAlgReset('3TL'); setActiveButton(this)">
+                3TL
+            </button>
+
+            <!-- RIGHT MOVEMENTS -->
+
+            <button id="btn-1R"
+                    type="button"
+                    onclick="setAlgReset('1R'); setActiveButton(this)">
+                1R
+            </button>
+
+            <button id="btn-2R"
+                    type="button"
+                    onclick="setAlgReset('2R'); setActiveButton(this)">
+                2R
+            </button>
+
+            <button id="btn-3TR"
+                    type="button"
+                    onclick="setAlgReset('3TR'); setActiveButton(this)">
+                3TR
+            </button>
 
         </div>
 
-    </section>  
-    <div id="demo-session" style="padding:20px; background:#f5f7fa; border-radius:12px;">
-      <div class="cube-area">
-          <div class="cube-wrapper">
-            <div class="cube-section">
-              <twisty-player
-                id="cube"
-                alg=""
-                back-view="true"
-                control-panel="bottom"
-                viewer-link="none"
-                hint-facelets="none"
-                background="000000"
-                style="display: block; width: 405px; height: 270px; margin: 0 auto; background:#4d4949cf;"
-              ></twisty-player>
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- SHARED 3D CUBE -->
+    <!-- ================================= -->
+
+    <div id="demo-session">
+
+        <div class="cube-area">
+
+            <div class="cube-wrapper">
+
+                <div class="cube-section">
+
+                    <twisty-player
+                        id="cube"
+                        alg=""
+                        back-view="true"
+                        control-panel="bottom"
+                        viewer-link="none"
+                        hint-facelets="none"
+                        background="000000">
+                    </twisty-player>
+
+                </div>
+
             </div>
-          </div>
-      </div>
-    </div>
-    <section style="margin-bottom:25px;">
 
-        <div id="speedControl">
-            <label for="speedRange">
-                Speed:
-                <span id="speedLabel">2.00×</span>
-            </label>
-            <input id="speedRange"
-                   type="range"
-                   min="0.25"
-                   max="10"
-                   step="0.25"
-                   value="2.0">
         </div>
 
-    </section>
-          <!-- Algorithm set selector -->
-    <div class="mode-buttons">
-      <button id="btnS0" class="active" onclick="setMode('S0'); setActiveModeButton(this)">Training</button>
-      <button id="btnS1" onclick="setMode('S1'); setActiveModeButton(this)">S1</button>
-      <button id="btnS2" onclick="setMode('S2'); setActiveModeButton(this)">S2</button>
-      <button id="btnS3" onclick="setMode('S3'); setActiveModeButton(this)">S3</button>
-      <button id="btnS4" onclick="setMode('S4'); setActiveModeButton(this)">S4</button>
-      <button id="btnS5" onclick="setMode('S5'); setActiveModeButton(this)">S5</button>
     </div>
 
-    <hr style="height: 4px; border: none; background-color: rgb(31, 41, 187);">
-    <div id="solving-controls">
 
-      <div class="step-box">
-        <button onclick="setAlgContinue('solveStep1'); setActiveButton(this)" id="btn-Step1">Solve Step1</button>
-        <button onclick="setAlgContinue('resetStep1'); setActiveButton(this)" id="btn-Step1_Inv">Reset Step1</button>
-      </div>
+    <!-- ================================= -->
+    <!-- COMPACT SPEED BAR -->
+    <!-- ================================= -->
 
-      <div class="step-box">
-        <button onclick="setAlgContinue('solveStep2'); setActiveButton(this)" id="btn-Step2">Solve Step2</button>
-        <button onclick="setAlgContinue('resetStep2'); setActiveButton(this)" id="btn-Step2_Inv">Reset Step2</button>
-      </div>
+    <div id="speedControl">
 
-      <div class="step-box">
-        <button onclick="setAlgContinue('solveStep3'); setActiveButton(this)" id="btn-Step3">Solve Step3</button>
-        <button onclick="setAlgContinue('resetStep3'); setActiveButton(this)" id="btn-Step3_Inv">Reset Step3</button>
-      </div>
+        <label for="speedRange">
+            Speed:
+            <span id="speedLabel">2.00×</span>
+        </label>
 
-      <div class="step-box">
-        <button onclick="setAlgContinue('solveStep4'); setActiveButton(this)" id="btn-Step4">Solve Step4</button>
-        <button onclick="setAlgContinue('resetStep4'); setActiveButton(this)" id="btn-Step4_Inv">Reset Step4</button>
-      </div>
-
-      <div class="step-box">
-        <button onclick="setAlgContinue('solveStep5'); setActiveButton(this)" id="btn-Step5">Solve Step5</button>
-        <button onclick="setAlgContinue('resetStep5'); setActiveButton(this)" id="btn-Step5_Inv">Reset Step5</button>
-      </div>
-
-      <div class="step-box">
-        <button onclick="setAlgContinue('FullSolve'); setActiveButton(this)" id="btn-FullSolve">FULL SOLVE</button>
-        <button onclick="scrambleCube(); setActiveButton(this)" id="btn-Scramble">Scramble</button>
-      </div>
+        <input
+            id="speedRange"
+            type="range"
+            min="0.25"
+            max="10"
+            step="0.25"
+            value="2.0">
 
     </div>
-    
-    <div style="max-width:720px; margin: 50px auto; padding:0px 0px;">
-    
+
+
+    <!-- ================================= -->
     <!-- DEMO SESSIONS -->
+    <!-- ================================= -->
 
-        <h1 style=" text-align:center;
-                   font-size: 1.8rem;
-                   color:#122043;">
+    <section class="training-section"
+             id="demo-sessions">
+
+        <div class="mode-buttons demo-modes">
+
+            <button id="btnS1"
+                    type="button"
+                    onclick="setMode('S1'); setActiveModeButton(this)">
+                S1
+            </button>
+
+            <button id="btnS2"
+                    type="button"
+                    onclick="setMode('S2'); setActiveModeButton(this)">
+                S2
+            </button>
+
+            <button id="btnS3"
+                    type="button"
+                    onclick="setMode('S3'); setActiveModeButton(this)">
+                S3
+            </button>
+
+            <button id="btnS4"
+                    type="button"
+                    onclick="setMode('S4'); setActiveModeButton(this)">
+                S4
+            </button>
+
+            <button id="btnS5"
+                    type="button"
+                    onclick="setMode('S5'); setActiveModeButton(this)">
+                S5
+            </button>
+
+        </div>
+
+
+        <!-- ================================= -->
+        <!-- SOLVING CONTROLS -->
+        <!-- ================================= -->
+
+        <div id="solving-controls">
+
+            <!-- STEP 1 -->
+
+            <div class="step-box">
+
+                <button id="btn-Step1"
+                        type="button"
+                        onclick="setAlgContinue('solveStep1'); setActiveButton(this)">
+                    Solve Step1
+                </button>
+
+                <button id="btn-Step1_Inv"
+                        type="button"
+                        onclick="setAlgContinue('resetStep1'); setActiveButton(this)">
+                    Reset Step1
+                </button>
+
+            </div>
+
+
+            <!-- STEP 2 -->
+
+            <div class="step-box">
+
+                <button id="btn-Step2"
+                        type="button"
+                        onclick="setAlgContinue('solveStep2'); setActiveButton(this)">
+                    Solve Step2
+                </button>
+
+                <button id="btn-Step2_Inv"
+                        type="button"
+                        onclick="setAlgContinue('resetStep2'); setActiveButton(this)">
+                    Reset Step2
+                </button>
+
+            </div>
+
+
+            <!-- STEP 3 -->
+
+            <div class="step-box">
+
+                <button id="btn-Step3"
+                        type="button"
+                        onclick="setAlgContinue('solveStep3'); setActiveButton(this)">
+                    Solve Step3
+                </button>
+
+                <button id="btn-Step3_Inv"
+                        type="button"
+                        onclick="setAlgContinue('resetStep3'); setActiveButton(this)">
+                    Reset Step3
+                </button>
+
+            </div>
+
+
+            <!-- STEP 4 -->
+
+            <div class="step-box">
+
+                <button id="btn-Step4"
+                        type="button"
+                        onclick="setAlgContinue('solveStep4'); setActiveButton(this)">
+                    Solve Step4
+                </button>
+
+                <button id="btn-Step4_Inv"
+                        type="button"
+                        onclick="setAlgContinue('resetStep4'); setActiveButton(this)">
+                    Reset Step4
+                </button>
+
+            </div>
+
+
+            <!-- STEP 5 -->
+
+            <div class="step-box">
+
+                <button id="btn-Step5"
+                        type="button"
+                        onclick="setAlgContinue('solveStep5'); setActiveButton(this)">
+                    Solve Step5
+                </button>
+
+                <button id="btn-Step5_Inv"
+                        type="button"
+                        onclick="setAlgContinue('resetStep5'); setActiveButton(this)">
+                    Reset Step5
+                </button>
+
+            </div>
+
+
+            <!-- FULL SOLVE AND SCRAMBLE -->
+
+            <div class="step-box">
+
+                <button id="btn-FullSolve"
+                        type="button"
+                        onclick="setAlgContinue('FullSolve'); setActiveButton(this)">
+                    FULL SOLVE
+                </button>
+
+                <button id="btn-Scramble"
+                        type="button"
+                        onclick="scrambleCube(); setActiveButton(this)">
+                    Scramble
+                </button>
+
+            </div>
+
+        </div>
+
+        <h2>
             Demo Sessions
-        </h1>
-
-        <p style="line-height:1.75;">
-            S1, S2, S3, S4 and S5 each represent a complete solving session. Every session
-            begins with a unique scramble generated using Twizzle tools
-            within the cubing.js ecosystem and progresses through all five
-            steps of the Visual Structural Method.
-        </p>
-
-        <p style="line-height:1.75;">
-            Select S1, S2, S3, S4 or S5. Set the playback speed to the highest setting and press <strong>Scramble</strong>. Once the scramble finishes, adjust the playback speed and solve the cube by running Steps 1 through 5 in sequence, or complete the entire solve in one continuous playback by pressing <strong>FULL SOLVE</strong>.
-        </p>
-
-        <p style="line-height:1.75; margin-bottom:0;">
-            Each step can be replayed as often as needed.
-            Use the playback panel controls to repeat, restart, skip to the end, or <b>move
-             forward and backward one move at a time</b>. These controls allow learners to examine structural movements, travel paths, and visual patterns at their own pace.
-        </p>
-        <br> <br>
-
-    <!-- IMPORTANT NOTE -->
-    <!-- UNDERSTANDING THE SOLVE SEQUENCE -->
-    <section style="background:#f4f6fa;
-                    border-left:5px solid #122043;
-                    padding:24px;
-                    border-radius:8px;
-                    margin-bottom:50px;">
-
-        <h2 style="margin-top:0; color:#122043;">
-            Understanding the Solve Sequence
         </h2>
-
-        <p style="line-height:1.75;">
-            The demonstration follows the five steps of the
-            Visual Structural Method, building the cube through
-            three structural stages:
-            <strong>Foundation → Walls → Windows</strong>.
-        </p>
-
-        <p style="line-height:1.75;">
-            Each step builds upon the structure established by
-            the previous one. To preserve this progression,
-            learners move forward through the steps in order,
-            while resets follow the reverse order of construction.
-        </p>
-
-        <p style="line-height:1.75; margin-bottom:0;">
-            This allows learners to observe how the cube's
-            structure develops progressively toward the
-            completed solve.
-        </p>
-
-    </section>
-
-    <!-- STEP 5 NOTE -->
-    <section style="background:#f4f6fa;
-                    border-left:5px solid #122043;
-                    padding:24px;
-                    border-radius:8px;
-                    margin-bottom:50px;">
-
-        <h2 style="margin-top:0; color:#122043;">
-            About Step 5 in the Solved Examples
-        </h2>
-
-        <p style="line-height:1.75; margin-bottom:0;">
-            Step 5 completes the final alignment of the center
-            colors, finishing the Windows stage of the cube.
-            This completes the five-step structural progression
-            of <strong>Foundation → Walls → Windows</strong>.
-        </p>
 
     </section>
     
-    </div>
+    <!-- ================================= -->
+    <!-- SHORT INSTRUCTIONS -->
+    <!-- ================================= -->
 
-    <!-- BACK -->
+    <section class="card">
 
-    <div style="text-align:center; margin-top:40px;">
+        <h2>
+            How to Use the Training Cube
+        </h2>
 
-        <a href="index.html#history"
-           style="display:inline-block;
-                  padding:8px 16px;
-                  font-size:14px;
-                  font-weight:600;
-                  color:#effaa7;
-                  background:#6c95ed;
-                  border-radius:6px;
-                  text-decoration:none;">
+        <h3>
+            Complete Solving Demonstrations
+        </h3>
+
+        <p>
+            Select <b>S1</b> to <b>S5</b>.
+            Set the speed to its highest setting
+            and press <strong>Scramble</strong>.
+        </p>
+
+        <p>
+            After scrambling, reduce the speed
+            and play Steps 1 through 5 in order,
+            or select <strong>FULL SOLVE</strong>.
+        </p>
+
+        <p>
+            Use the playback controls to pause,
+            replay, or examine individual turns.
+            Reset completed steps in reverse order.
+        </p>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- STEP 5 NOTE -->
+    <!-- ================================= -->
+
+    <!-- ================================= -->
+    <!-- BACK TO HOME -->
+    <!-- ================================= -->
+
+    <div class="nav-back">
+
+        <a href="index.html#new-visitors"
+           class="back-button">
             ← Back to Home
         </a>
 
@@ -281,6 +649,12 @@
 
 </div>
 
+</main>
+
+
+<!-- EXISTING JAVASCRIPT -->
+
 <script src="script.js"></script>
+
 </body>
 </html>
