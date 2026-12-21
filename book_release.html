@@ -213,7 +213,7 @@
       }
 
       .front-cover-title {
-        font-size: clamp(28px, 6vw, 52px);
+        font-size: clamp(24px, 6vw, 52px);
         font-weight: 700;
         color: #003366;
         margin-top: 30px;
@@ -727,38 +727,56 @@
     <!-- ================================= -->
 
     <div class="front-cover" id="front-cover">
-      <div class="front-cover-title" style="font-size: 2.2rem; line-height: 0;">
-        The 1980 Method Reborn
-      </div>
 
-      <div class="front-cover-subtitle">
+      <!-- MAIN BOOK TITLE -->
+      <div class="front-cover-title"
+          style="font-size: clamp(30px, 6vw, 52px);
+                  line-height: 1.2;">
         The Visual <br />
         Structural Method™
       </div>
 
+      <!-- ADJUSTABLE CUBE IMAGE -->
       <div class="front-cover-cube-wrapper">
         <img
           src="cube.png"
           alt="Visual Structural Method cube sequence"
           class="front-cover-cube-image"
+          style="width: 100%;
+                max-width: 500px;
+                height: auto;"
         />
       </div>
 
-      <div class="front-cover-tagline" style="line-height: 1.35">
-        An Intuitive Structure-Based 3D Architectural Approach for Solving the
-        2×2 and 3×3 Cubes
+      <!-- STRUCTURAL LEARNING PHILOSOPHY -->
+      <div class="front-cover-structure"
+          style="font-size: clamp(14px, 2.5vw, 24px);
+                  font-weight: bold;
+                  text-align: center;
+                  white-space: nowrap;
+                  line-height: 1.4;">
+        Foundation → Walls → Windows
       </div>
 
-      <div class="front-cover-author" style="margin-top: 80px">
+      <br>
+
+      <!-- BOOK DESCRIPTION -->
+      <div class="front-cover-tagline"
+          style="line-height: 1.35;">
+        An Intuitive Structure-Based 3D Architectural Approach
+        for Solving the 2×2 and 3×3 Cubes
+      </div>
+
+      <!-- AUTHOR -->
+      <div class="front-cover-author"
+          style="margin-top: 80px;">
         <strong>
           By TeckeL
           <br />
-          Inventor of the Visual Structural Method
-          <br />
-          First discovered at age fourteen and refined through decades of
-          observation and improvement
+          Creator of the Visual Structural Method™
         </strong>
       </div>
+
     </div>
 
     <!-- ================================= -->
@@ -766,33 +784,33 @@
     <!-- ================================= -->
 
     <div class="back-cover">
-      <div class="back-cover-tagline" style="font-size: 1.50rem; line-height: 1.1;">
+      <div class="back-cover-tagline" style="font-size: 1.60rem; line-height: 1.2;">
         A House-Building Approach That Turns the Cube into a Clear Logical
         Structure
       </div>
-
+      <br>
       <!-- BOOK DESCRIPTION -->
       <div>
-        <p style="margin: 20px 0; font-size: 0.90rem; line-height: 1.1;">
+        <p style="margin: 20px 0; font-size: 0.90rem; line-height: 1.2;">
           The Visual Structural Method™ (VSM) is a complete learning system that
           teaches beginners to solve the 2×2 and 3×3 cubes through structure,
           visual patterns, and guided practice.
         </p>
 
-        <p style="margin: 0px 0; font-size: 0.90rem; line-height: 1.1;">
+        <p style="margin: 0px 0; font-size: 0.90rem; line-height: 1.2;">
           The book explains the complete method through clear instructions,
           detailed 3D diagrams, movement arrows, visual pattern guides, and
           practice activities.
         </p>
 
-        <p style="margin: 10px 0; font-size: 0.90rem; line-height: 1.1;">
+        <p style="margin: 10px 0; font-size: 0.90rem; line-height: 1.2;">
           Learners are encouraged to recognize what has already been built,
           what is still missing, and what needs to happen next. Each step has a
           clear purpose, and learners can practice until they feel comfortable
           before moving to the next step.
         </p>
 
-        <p style="margin: 10px 0; font-size: 0.90rem; line-height: 1.1;">
+        <p style="margin: 10px 0; font-size: 0.90rem; line-height: 1.2;">
           The Visual Structural Method™ teaches the Cube through a familiar
           house-building approach:
           <strong>Foundation → Walls → Windows</strong>. Step by step, learners
@@ -800,7 +818,7 @@
           and 3×3 cubes work.
         </p>
 
-        <p style="margin: 10px 0; font-size: 0.90rem; line-height: 1.1;">
+        <p style="margin: 10px 0; font-size: 0.90rem; line-height: 1.2;">
           Rather than relying primarily on long collections of memorized
           algorithms, learners work with recurring visual patterns, structural
           rules, and three core Visual Pattern Moves. They learn how corner
@@ -808,23 +826,23 @@
           correct unfinished sections while protecting completed work.
         </p>
 
-        <p style="font-size: 0.90rem; line-height: 1.1;">
+        <p style="font-size: 0.90rem; line-height: 1.2;">
           Designed for children, parents, teachers, and adult learners, this
           method encourages curiosity, observation, and understanding. Whether
           you are learning for the first time or returning after years away,
           VSM offers a structured and visual way to explore cube solving.
         </p>
       </div>
-
+      <br>
       <!-- LEARNING OBJECTIVES -->
-      <p style="margin: -10px 0 -10px 0; font-size: 1.1rem; line-height: 1.1;">
+      <p style="margin: -10px 0 -10px 0; font-size: 1.2rem; line-height: 1.2;">
         <b> You will learn to:</b>
       </p>
 
       <ul
         style="
           font-size: 0.90rem;
-          line-height: 1.1;
+          line-height: 1.2;
           padding-left: 24px;
           margin-bottom: -20px;
         "
@@ -835,10 +853,11 @@
         <li>Apply three core Visual Pattern Moves to make corrections.</li>
         <li>Complete the Cube through five structural solving steps.</li>
       </ul>
-
+      <br>
       <!-- ABOUT THE AUTHOR -->
       <div class="back-cover-author-title">About the Author</div>
-      <p style="margin-top: 10px; font-size: 0.85rem; line-height: 1.2">
+      <br>
+      <p style="margin-top: 10px; font-size: 0.90rem; line-height: 1.2">
         TeckeL is an engineering leader and systems architect with deep
         experience in embedded systems, thermal imaging, and system level
         problem solving. He discovered the Visual Structural Method at age
