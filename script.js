@@ -21,11 +21,11 @@
       S1 — your current working algorithms
     --------------------------------------------------------- */
     const algsS1 = {
-      "solveStep1": "D' F D' R D' B' D B",
-      "solveStep2": "z2 R U' L' U R' U' L F U' B' U F' U' B R' U2 R U R' U2 L U' R U L' U",
-      "solveStep3": "E R E2 R' E' R' E2 R E F E' F' E2 L' E2 L E B' E B E' F' E2 F E' B E B' E B E2 B'" ,
-      "solveStep4": "F E' F E F2 E F' E' F R2 E' R2",
-      "solveStep5": "S E S' E'",
+      "solveStep1": "D' F D' R D' B' D B",  //8
+      "solveStep2": "z2 R U' L' U R' U' L F U' B' U F' U' B R' U2 R U R' U2 L U' R U L' U", //26
+      "solveStep3": "E R E2 R' E' R' E2 R E F E' F' E2 L' E2 L E B' E B E' F' E2 F E' B E B' E B E2 B'" , //32
+      "solveStep4": "F E' F E F2 E F' E' F R2 E' R2", //12
+      "solveStep5": "S E S' E'", //4
 
       "resetStep1": "B' D' B D R' D F' D",
       "resetStep2": "U' L U' R' U L' U2 R U' R' U2 R B' U F U' B U F' L' U R U' L U R' z2",
@@ -41,7 +41,7 @@
       S2 — another NEW algorithm set
     --------------------------------------------------------- */
     const algsS2 = {
-      "solveStep1": "D' R' D' R B2 D' L' D' L",
+      "solveStep1": "D' R' D' R B2 D' L' D' L", //9
       "solveStep2": "z2 F U' B' U F' U' B R' U L U' R U L' F' U2 F U F' U2 B U' F U B'",
       "solveStep3": "E' R E2 R' F E2 F' E2 L' E' L E2 B E2 B' R E' R2 E2 R E2 L' E' L ",
       "solveStep4": "F2 E2 F2 E2",
